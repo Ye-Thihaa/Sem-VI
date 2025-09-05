@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ai_ml_engineer",
+    "title": "AI/ML Engineer",
+    "description": "Designs, builds, and deploys machine learning models in production environments.",
+    "roadmap_url": "https://github.com/CodeWithEugene/career-roadmaps/tree/main/AI-ML-Engineer",
+    "relevant_majors": ["Computer Science", "AI & Data Science", "Software Engineering"],
+    "skills_required": {
+      "programming": 4,
+      "math": 5,
+      "ai_ml": 5,
+      "cloud": 3,
+      "research": 4,
+      "time_management": 3
+    },
+    "industry_focus": ["Tech", "Finance", "Healthcare", "Automotive"],
+    "entry_level_salary_range": "$70k - $95k"
+  },
+  {
+    "id": "backend_developer",
+    "title": "Backend Developer",
+    "description": "Builds and maintains server-side logic, databases, and APIs for web applications.",
+    "roadmap_url": "https://github.com/CodeWithEugene/career-roadmaps/tree/main/Backend-Developer",
+    "relevant_majors": ["Computer Science", "Software Engineering", "Information Technology"],
+    "skills_required": {
+      "programming": 5,
+      "networking": 4,
+      "security": 3,
+      "cloud": 4,
+      "enterprise": 4,
+      "time_management": 4
+    },
+    "industry_focus": ["Tech", "E-commerce", "Enterprise"],
+    "entry_level_salary_range": "$65k - $85k"
+  },
+  {
+    "id": "devops_engineer",
+    "title": "DevOps Engineer",
+    "description": "Bridges development and operations by automating deployment pipelines and managing infrastructure.",
+    "roadmap_url": "https://github.com/CodeWithEugene/career-roadmaps/tree/main/DevOps-Engineer",
+    "relevant_majors": ["Information Technology", "Computer Science", "Cloud Computing"],
+    "skills_required": {
+      "cloud": 5,
+      "networking": 5,
+      "security": 4,
+      "programming": 3,
+      "time_management": 4
+    },
+    "industry_focus": ["Tech", "Finance", "Enterprise"],
+    "entry_level_salary_range": "$70k - $90k"
+  },
+  {
+    "id": "cybersecurity_analyst",
+    "title": "Cybersecurity Analyst",
+    "description": "Protects organizational systems and data by identifying vulnerabilities and responding to threats.",
+    "roadmap_url": "https://github.com/CodeWithEugene/career-roadmaps/tree/main/Cybersecurity-Analyst",
+    "relevant_majors": ["Cybersecurity", "Information Technology", "Computer Networking"],
+    "skills_required": {
+      "security": 5,
+      "networking": 4,
+      "interest_security": 5,
+      "enterprise": 3,
+      "time_management": 3
+    },
+    "industry_focus": ["Government", "Finance", "Healthcare", "Defense"],
+    "entry_level_salary_range": "$60k - $80k"
+  },
+  {
+    "id": "frontend_developer",
+    "title": "Frontend Developer",
+    "description": "Creates user interfaces and experiences for web and mobile applications using modern frameworks.",
+    "roadmap_url": "https://github.com/CodeWithEugene/career-roadmaps/tree/main/Frontend-Developer",
+    "relevant_majors": ["Computer Science", "Software Engineering", "Web Development"],
+    "skills_required": {
+      "programming": 5,
+      "design_sense": 4,
+      "research": 3,
+      "time_management": 4
+    },
+    "industry_focus": ["Tech", "E-commerce", "Media"],
+    "entry_level_salary_range": "$60k - $80k"
+  },
+  {
+    "id": "data_scientist",
+    "title": "Data Scientist",
+    "description": "Analyzes complex datasets to extract insights and build predictive models for business decisions.",
+    "roadmap_url": "https://github.com/CodeWithEugene/career-roadmaps/tree/main/Data-Scientist",
+    "relevant_majors": ["Data Science", "Statistics", "AI & Data Science"],
+    "skills_required": {
+      "math": 5,
+      "programming": 4,
+      "research": 5,
+      "ai_ml": 3,
+      "time_management": 3
+    },
+    "industry_focus": ["Tech", "Finance", "Healthcare", "Marketing"],
+    "entry_level_salary_range": "$70k - $95k"
+  },
+  {
+    "id": "cloud_architect",
+    "title": "Cloud Architect",
+    "description": "Designs and manages scalable, secure cloud infrastructure solutions for enterprises.",
+    "roadmap_url": "https://github.com/CodeWithEugene/career-roadmaps/tree/main/Cloud-Architect",
+    "relevant_majors": ["Cloud Computing", "Computer Science", "Information Technology"],
+    "skills_required": {
+      "cloud": 5,
+      "networking": 4,
+      "security": 4,
+      "enterprise": 5,
+      "time_management": 4
+    },
+    "industry_focus": ["Enterprise", "Finance", "Tech"],
+    "entry_level_salary_range": "$85k - $120k"
+  },
+  {
+    "id": "mobile_developer",
+    "title": "Mobile Developer",
+    "description": "Builds native and cross-platform mobile applications for iOS and Android devices.",
+    "roadmap_url": "https://github.com/CodeWithEugene/career-roadmaps/tree/main/Mobile-Developer",
+    "relevant_majors": ["Computer Science", "Software Engineering", "Mobile Development"],
+    "skills_required": {
+      "programming": 5,
+      "design_sense": 4,
+      "research": 3,
+      "time_management": 4
+    },
+    "industry_focus": ["Tech", "E-commerce", "Gaming"],
+    "entry_level_salary_range": "$65k - $85k"
+  },
+  {
+    "id": "site_reliability_engineer",
+    "title": "Site Reliability Engineer (SRE)",
+    "description": "Ensures high availability and performance of large-scale systems through automation and monitoring.",
+    "roadmap_url": "https://github.com/CodeWithEugene/career-roadmaps/tree/main/Site-Reliability-Engineer",
+    "relevant_majors": ["Computer Science", "Information Technology", "Cloud Computing"],
+    "skills_required": {
+      "programming": 4,
+      "networking": 5,
+      "cloud": 4,
+      "security": 3,
+      "time_management": 5
+    },
+    "industry_focus": ["Tech", "Enterprise", "Finance"],
+    "entry_level_salary_range": "$80k - $110k"
+  },
+  {
+    "id": "product_manager_tech",
+    "title": "Technical Product Manager",
+    "description": "Leads product development by bridging technical teams with business strategy and user needs.",
+    "roadmap_url": "https://github.com/CodeWithEugene/career-roadmaps/tree/main/Product-Manager",
+    "relevant_majors": ["Computer Science", "Business Administration", "Software Engineering"],
+    "skills_required": {
+      "programming": 3,
+      "research": 5,
+      "enterprise": 5,
+      "time_management": 5,
+      "design_sense": 3
+    },
+    "industry_focus": ["Tech", "Startups", "Enterprise"],
+    "entry_level_salary_range": "$75k - $100k"
+  }
+]

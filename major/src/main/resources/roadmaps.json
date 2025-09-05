@@ -1,0 +1,3470 @@
+{
+  "agile-coach": {
+    "title": "Agile Coach Career Roadmap",
+    "introduction": "Agile Coaches train and mentor teams to adopt Agile practices, driving cultural change.",
+    "key_skills": [
+      "Agile Methodologies",
+      "Coaching",
+      "Facilitation",
+      "Change Management",
+      "Leadership",
+      "Metrics Analysis",
+      "Organizational Insight"
+    ],
+    "educational_background": [
+      "Bachelor’s in Business or IT",
+      "Certifications: ICAgile, SAFe Agilist"
+    ],
+    "technologies_and_tools": {
+      "Agile Tools": {
+        "items": ["Jira", "Rally", "VersionOne"],
+        "purpose": "Team tracking"
+      },
+      "Collaboration": {
+        "items": ["Miro", "MURAL"],
+        "purpose": "Workshops"
+      },
+      "Frameworks": {
+        "items": ["SAFe", "LeSS", "Scrum@Scale"],
+        "purpose": "Scaling Agile"
+      },
+      "Metrics": {
+        "items": ["Tableau", "Excel"],
+        "purpose": "Performance analysis"
+      },
+      "Communication": {
+        "items": ["Slack", "Microsoft Teams"],
+        "purpose": "Team engagement"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Agile, Scrum basics.",
+      "Certifications (6-12 Months): Earn ICAgile, coach small teams.",
+      "Facilitation (1-2 Years): Run workshops, use Miro.",
+      "Intermediate (2-3 Years): Certify in SAFe, train organizations.",
+      "Professional (3-5 Years): Lead Agile transformations, scale practices.",
+      "Senior (5+ Years): Advise executives, innovate Agile."
+    ],
+    "tips_for_advancement": [
+      "Build emotional intelligence.",
+      "Network at Agile Alliance.",
+      "Master large-scale Agile.",
+      "Focus on culture change."
+    ]
+  },
+  "ai-ml-engineer": {
+    "title": "AI/ML Engineer Career Roadmap",
+    "introduction": "AI/ML Engineers build models for predictions, automation, and insights, driving advancements in tech.",
+    "key_skills": [
+      "Programming (Python, R)",
+      "Math (stats, algebra)",
+      "Machine Learning",
+      "Deep Learning",
+      "Data Engineering",
+      "Model Deployment"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS/Math; Master’s/PhD common",
+      "Certifications: Coursera ML, TensorFlow Developer"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Python", "R", "Julia"],
+        "purpose": "ML coding"
+      },
+      "Frameworks": {
+        "items": ["TensorFlow", "PyTorch", "Keras"],
+        "purpose": "Model building"
+      },
+      "Data": {
+        "items": ["Pandas", "Spark", "SQL"],
+        "purpose": "Data processing"
+      },
+      "Cloud": {
+        "items": ["AWS Sagemaker", "Azure AI"],
+        "purpose": "Scalable ML"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Python, linear algebra.",
+      "ML Intro (6-12 Months): Study Scikit-learn, basic models.",
+      "Deep Learning (1-2 Years): Use TensorFlow, build neural nets.",
+      "Projects (2-3 Years): Create AI apps, certify.",
+      "Professional (3-5 Years): Deploy models, work in industry.",
+      "Expert (5+ Years): Lead AI teams, innovate algorithms."
+    ],
+    "tips_for_advancement": [
+      "Publish research or projects.",
+      "Explore ethics in AI.",
+      "Stay ahead with arXiv papers.",
+      "Collaborate with data scientists."
+    ]
+  },
+  "api-developer": {
+    "title": "API Developer Career Roadmap",
+    "introduction": "API Developers design and maintain application programming interfaces, enabling seamless data exchange.",
+    "key_skills": [
+      "Programming (Python, Java)",
+      "REST/GraphQL",
+      "API Design",
+      "Authentication (OAuth)",
+      "Documentation",
+      "Testing (Postman)",
+      "Scalability"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Software Engineering",
+      "Certifications: AWS API Gateway, Postman API"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Python", "Java", "Node.js"],
+        "purpose": "API coding"
+      },
+      "Frameworks": {
+        "items": ["Flask", "Spring Boot", "Express"],
+        "purpose": "API development"
+      },
+      "Testing": {
+        "items": ["Postman", "SoapUI"],
+        "purpose": "API validation"
+      },
+      "Docs": {
+        "items": ["Swagger", "OpenAPI"],
+        "purpose": "API documentation"
+      },
+      "Cloud": {
+        "items": ["AWS API Gateway", "Azure API"],
+        "purpose": "API hosting"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Python, REST basics.",
+      "APIs (6-12 Months): Build REST APIs, certify in Postman.",
+      "Intermediate (1-2 Years): Use GraphQL, document with Swagger.",
+      "Advanced (2-3 Years): Secure APIs, optimize performance.",
+      "Professional (3-5 Years): Lead API projects, integrate systems.",
+      "Senior (5+ Years): Architect API ecosystems, mentor devs."
+    ],
+    "tips_for_advancement": [
+      "Build public APIs.",
+      "Stay updated with API standards.",
+      "Contribute to API frameworks.",
+      "Focus on rate limiting."
+    ]
+  },
+  "ar-vr-developer": {
+    "title": "AR/VR Developer Career Roadmap",
+    "introduction": "AR/VR Developers craft experiences for gaming, education, and more using 3D tools and engines.",
+    "key_skills": [
+      "3D Programming (Unity)",
+      "C# or C++",
+      "AR/VR SDKs (ARKit)",
+      "3D Modeling",
+      "Spatial Audio",
+      "Performance Optimization",
+      "User Interaction"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Game Design",
+      "Certifications: Unity AR/VR Developer"
+    ],
+    "technologies_and_tools": {
+      "Engines": {
+        "items": ["Unity", "Unreal Engine"],
+        "purpose": "AR/VR creation"
+      },
+      "Languages": {
+        "items": ["C#", "C++", "HLSL"],
+        "purpose": "Coding and shaders"
+      },
+      "SDKs": {
+        "items": ["ARKit", "ARCore", "Oculus SDK"],
+        "purpose": "Platform integration"
+      },
+      "Modeling": {
+        "items": ["Blender", "Maya"],
+        "purpose": "3D assets"
+      },
+      "Tools": {
+        "items": ["Visual Studio", "XR Interaction Toolkit"],
+        "purpose": "Development"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Unity, C# basics.",
+      "3D (6-12 Months): Create 3D models, certify in Unity.",
+      "AR/VR (1-2 Years): Build AR apps with ARKit, VR with Oculus.",
+      "Intermediate (2-3 Years): Optimize for headsets, add multiplayer.",
+      "Professional (3-5 Years): Lead AR/VR projects, innovate UX.",
+      "Senior (5+ Years): Design AR/VR platforms, mentor devs."
+    ],
+    "tips_for_advancement": [
+      "Publish AR/VR demos.",
+      "Attend VR DevCon.",
+      "Learn spatial computing.",
+      "Focus on motion sickness fixes."
+    ]
+  },
+  "automation-engineer": {
+    "title": "Automation Engineer Career Roadmap",
+    "introduction": "Automation Engineers design tools and scripts to automate processes in IT, manufacturing, and more.",
+    "key_skills": [
+      "Programming (Python)",
+      "Automation Tools (UiPath)",
+      "Scripting (Bash)",
+      "Process Analysis",
+      "Testing",
+      "Cloud (Azure)",
+      "Problem-Solving"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Engineering",
+      "Certifications: UiPath RPA, Ansible Certified"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Python", "Java", "Bash"],
+        "purpose": "Automation coding"
+      },
+      "Tools": {
+        "items": ["UiPath", "Blue Prism"],
+        "purpose": "RPA"
+      },
+      "IT Automation": {
+        "items": ["Ansible", "Puppet"],
+        "purpose": "Infrastructure"
+      },
+      "Testing": {
+        "items": ["Selenium", "Robot Framework"],
+        "purpose": "Automated testing"
+      },
+      "Cloud": {
+        "items": ["Azure Automation", "AWS Lambda"],
+        "purpose": "Scalable automation"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Python, process basics.",
+      "Tools (6-12 Months): Use UiPath, certify in Ansible.",
+      "Intermediate (1-2 Years): Automate IT tasks, test scripts.",
+      "Advanced (2-3 Years): Build RPA bots, optimize processes.",
+      "Professional (3-5 Years): Lead automation projects, scale solutions.",
+      "Senior (5+ Years): Design automation frameworks, mentor."
+    ],
+    "tips_for_advancement": [
+      "Build personal automation projects.",
+      "Stay updated with RPA trends.",
+      "Join automation forums.",
+      "Focus on AI-driven automation."
+    ]
+  },
+  "backend-developer": {
+    "title": "Backend Developer Career Roadmap",
+    "introduction": "Backend Developers create and maintain server-side systems, APIs, and databases that support frontends.",
+    "key_skills": [
+      "Programming (Node.js, Python)",
+      "Databases (SQL, NoSQL)",
+      "APIs (REST, GraphQL)",
+      "Server Management",
+      "Security (OAuth)",
+      "Caching (Redis)",
+      "Scalability"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Software Engineering",
+      "Certifications: AWS Developer Associate"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Node.js", "Python", "Java"],
+        "purpose": "Server logic"
+      },
+      "Databases": {
+        "items": ["MySQL", "MongoDB", "PostgreSQL"],
+        "purpose": "Data storage"
+      },
+      "APIs": {
+        "items": ["Express", "Django REST", "FastAPI"],
+        "purpose": "API development"
+      },
+      "Tools": {
+        "items": ["Docker", "Postman"],
+        "purpose": "Deployment and testing"
+      },
+      "Caching": {
+        "items": ["Redis", "Memcached"],
+        "purpose": "Performance boosts"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Python, databases basics.",
+      "APIs (6-12 Months): Build REST APIs with Express, certify.",
+      "Intermediate (1-2 Years): Scale servers, use Docker.",
+      "Specialization (2-3 Years): Focus on GraphQL or microservices.",
+      "Professional (3-5 Years): Optimize backends, secure APIs.",
+      "Senior (5+ Years): Architect systems, lead backend teams."
+    ],
+    "tips_for_advancement": [
+      "Master cloud deployment.",
+      "Learn message queues (e.g., RabbitMQ).",
+      "Contribute to backend frameworks.",
+      "Focus on API security."
+    ]
+  },
+  "big-data-engineer": {
+    "title": "Big Data Engineer Career Roadmap",
+    "introduction": "Big Data Engineers design infrastructure for large-scale data, enabling analytics and machine learning.",
+    "key_skills": [
+      "Programming (Java, Scala)",
+      "Big Data Tools (Hadoop)",
+      "Data Pipelines",
+      "Cloud (AWS)",
+      "Distributed Systems",
+      "Performance Tuning",
+      "Data Security"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Data Engineering",
+      "Certifications: Cloudera CDP, AWS Big Data"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Java", "Scala", "Python"],
+        "purpose": "Data processing"
+      },
+      "Frameworks": {
+        "items": ["Hadoop", "Spark", "Flink"],
+        "purpose": "Big data handling"
+      },
+      "Storage": {
+        "items": ["HDFS", "Cassandra", "Hive"],
+        "purpose": "Data storage"
+      },
+      "Cloud": {
+        "items": ["AWS EMR", "GCP Dataproc"],
+        "purpose": "Scalable processing"
+      },
+      "Streaming": {
+        "items": ["Kafka", "Storm"],
+        "purpose": "Real-time data"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Java, SQL basics.",
+      "Hadoop (6-12 Months): Use Hadoop, certify in AWS.",
+      "Spark (1-2 Years): Build Spark pipelines, manage HDFS.",
+      "Intermediate (2-3 Years): Stream with Kafka, optimize jobs.",
+      "Professional (3-5 Years): Architect big data systems, scale.",
+      "Senior (5+ Years): Lead data platforms, innovate solutions."
+    ],
+    "tips_for_advancement": [
+      "Master data partitioning.",
+      "Contribute to Apache projects.",
+      "Attend Hadoop Summit.",
+      "Focus on cost efficiency."
+    ]
+  },
+  "bioinformatics-specialist": {
+    "title": "Bioinformatics Specialist Career Roadmap",
+    "introduction": "Bioinformatics Specialists use computation to study genomics, proteomics, and biological systems.",
+    "key_skills": [
+      "Programming (Python, R)",
+      "Genomics",
+      "Statistics",
+      "Databases (SQL)",
+      "Bioinformatics Tools",
+      "Data Visualization",
+      "Research"
+    ],
+    "educational_background": [
+      "Bachelor’s in Biology, CS, or Bioinformatics",
+      "Certifications: Coursera Bioinformatics"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Python", "R", "Perl"],
+        "purpose": "Data analysis"
+      },
+      "Tools": {
+        "items": ["BLAST", "Bioconductor"],
+        "purpose": "Sequence analysis"
+      },
+      "Databases": {
+        "items": ["MySQL", "Ensembl"],
+        "purpose": "Biological data"
+      },
+      "Visualization": {
+        "items": ["ggplot2", "Matplotlib"],
+        "purpose": "Data presentation"
+      },
+      "Cloud": {
+        "items": ["AWS", "Galaxy"],
+        "purpose": "Scalable analysis"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Python, biology basics.",
+      "Tools (6-12 Months): Use BLAST, certify in Bioinformatics.",
+      "Intermediate (1-2 Years): Analyze genomes, visualize data.",
+      "Advanced (2-3 Years): Research specific fields (e.g., cancer).",
+      "Professional (3-5 Years): Lead bioinformatics projects, publish.",
+      "Senior (5+ Years): Innovate tools, advise biotech."
+    ],
+    "tips_for_advancement": [
+      "Publish in bioinformatics journals.",
+      "Attend ISMB conferences.",
+      "Join Biostars community.",
+      "Focus on personalized medicine."
+    ]
+  },
+  "blockchain-developer": {
+    "title": "Blockchain Developer Career Roadmap",
+    "introduction": "Blockchain Developers create dApps and smart contracts, revolutionizing finance, supply chains, and more.",
+    "key_skills": [
+      "Blockchain Concepts (consensus)",
+      "Programming (Solidity, Rust)",
+      "Cryptography",
+      "Smart Contracts",
+      "Distributed Systems",
+      "Security"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or self-taught",
+      "Certifications: Ethereum Developer, Hyperledger"
+    ],
+    "technologies_and_tools": {
+      "Platforms": {
+        "items": ["Ethereum", "Solana", "Hyperledger"],
+        "purpose": "Blockchain frameworks"
+      },
+      "Languages": {
+        "items": ["Solidity", "Rust", "JavaScript"],
+        "purpose": "Smart contract coding"
+      },
+      "Tools": {
+        "items": ["Truffle", "Remix", "Hardhat"],
+        "purpose": "Development environments"
+      },
+      "APIs": {
+        "items": ["Web3.js", "Ethers.js"],
+        "purpose": "Blockchain interaction"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn blockchain, cryptography basics.",
+      "Coding (6-12 Months): Master Solidity, deploy contracts.",
+      "dApps (1-2 Years): Build simple dApps, use Truffle.",
+      "Intermediate (2-3 Years): Certify, contribute to blockchain projects.",
+      "Professional (3-5 Years): Develop enterprise solutions.",
+      "Expert (5+ Years): Lead blockchain initiatives, innovate protocols."
+    ],
+    "tips_for_advancement": [
+      "Follow blockchain news (e.g., CoinDesk).",
+      "Build on testnets first.",
+      "Join crypto communities.",
+      "Focus on security audits."
+    ]
+  },
+  "business-intelligence-analyst": {
+    "title": "Business Intelligence Analyst Career Roadmap",
+    "introduction": "BI Analysts use data to optimize business strategies, creating reports and dashboards for stakeholders.",
+    "key_skills": [
+      "SQL",
+      "Data Visualization",
+      "BI Tools (Tableau)",
+      "Statistics",
+      "Business Acumen",
+      "ETL Processes",
+      "Communication"
+    ],
+    "educational_background": [
+      "Bachelor’s in Business, CS, or Analytics",
+      "Certifications: Microsoft Power BI, Tableau Desktop"
+    ],
+    "technologies_and_tools": {
+      "Querying": {
+        "items": ["SQL", "DAX"],
+        "purpose": "Data extraction"
+      },
+      "Visualization": {
+        "items": ["Tableau", "Power BI", "Looker"],
+        "purpose": "Dashboards"
+      },
+      "ETL": {
+        "items": ["Talend", "SSIS"],
+        "purpose": "Data preparation"
+      },
+      "Databases": {
+        "items": ["MySQL", "SQL Server"],
+        "purpose": "Data storage"
+      },
+      "Analytics": {
+        "items": ["Excel", "Google Analytics"],
+        "purpose": "Basic analysis"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn SQL, Excel analytics.",
+      "Visualization (6-12 Months): Master Tableau, certify.",
+      "ETL (1-2 Years): Build data pipelines, use Power BI.",
+      "Intermediate (2-3 Years): Analyze business KPIs, report.",
+      "Professional (3-5 Years): Lead BI projects, advise strategy.",
+      "Senior (5+ Years): Design BI systems, mentor analysts."
+    ],
+    "tips_for_advancement": [
+      "Focus on storytelling with data.",
+      "Learn advanced DAX.",
+      "Network with business leaders.",
+      "Stay updated with BI trends."
+    ]
+  },
+  "cloud-architect": {
+    "title": "Cloud Architect Career Roadmap",
+    "introduction": "Cloud Architects plan and implement cloud infrastructures, ensuring scalability, security, and cost-efficiency.",
+    "key_skills": [
+      "Cloud Platforms (AWS, Azure)",
+      "Architecture Design",
+      "IaC (Terraform)",
+      "Networking",
+      "Security",
+      "Cost Optimization",
+      "Multi-Cloud Strategy"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or IT",
+      "Certifications: AWS Solutions Architect, Azure Architect"
+    ],
+    "technologies_and_tools": {
+      "Platforms": {
+        "items": ["AWS", "Azure", "GCP"],
+        "purpose": "Cloud infrastructure"
+      },
+      "IaC": {
+        "items": ["Terraform", "CloudFormation"],
+        "purpose": "Automation"
+      },
+      "Networking": {
+        "items": ["VPC", "VPN", "Load Balancers"],
+        "purpose": "Connectivity"
+      },
+      "Security": {
+        "items": ["IAM", "Key Vault"],
+        "purpose": "Access control"
+      },
+      "Monitoring": {
+        "items": ["CloudWatch", "Stackdriver"],
+        "purpose": "Performance tracking"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn AWS basics, networking.",
+      "Certifications (6-12 Months): Earn AWS Architect, use Terraform.",
+      "Design (1-2 Years): Build cloud solutions, optimize costs.",
+      "Intermediate (2-3 Years): Secure clouds, certify in Azure.",
+      "Professional (3-5 Years): Lead migrations, design multi-cloud.",
+      "Senior (5+ Years): Innovate cloud strategies, advise CIOs."
+    ],
+    "tips_for_advancement": [
+      "Master hybrid cloud.",
+      "Attend AWS re:Invent.",
+      "Optimize for cost and performance.",
+      "Learn serverless architecture."
+    ]
+  },
+  "cloud-engineer": {
+    "title": "Cloud Engineer Career Roadmap",
+    "introduction": "Cloud Engineers manage cloud environments, ensuring scalability, security, and efficiency for apps and data.",
+    "key_skills": [
+      "Cloud Platforms (AWS, Azure)",
+      "Programming (Python)",
+      "Networking",
+      "Security",
+      "IaC (Terraform)",
+      "Monitoring",
+      "DevOps Basics"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or IT",
+      "Certifications: AWS Solutions Architect, Azure Administrator"
+    ],
+    "technologies_and_tools": {
+      "Platforms": {
+        "items": ["AWS", "Azure", "GCP"],
+        "purpose": "Cloud infrastructure"
+      },
+      "IaC": {
+        "items": ["Terraform", "CloudFormation"],
+        "purpose": "Automation"
+      },
+      "Programming": {
+        "items": ["Python", "Go", "Bash"],
+        "purpose": "Scripting"
+      },
+      "Monitoring": {
+        "items": ["CloudWatch", "Prometheus"],
+        "purpose": "Performance tracking"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn cloud concepts, AWS basics.",
+      "Certifications (6-12 Months): Earn AWS Cloud Practitioner.",
+      "Hands-On (1-2 Years): Deploy apps, use Terraform.",
+      "Intermediate (2-3 Years): Secure cloud envs, certify further.",
+      "Professional (3-5 Years): Optimize costs, lead migrations.",
+      "Senior (5+ Years): Architect multi-cloud solutions."
+    ],
+    "tips_for_advancement": [
+      "Master hybrid cloud setups.",
+      "Automate everything.",
+      "Learn cost optimization.",
+      "Attend AWS re:Invent."
+    ]
+  },
+  "computer-vision-engineer": {
+    "title": "Computer Vision Engineer Career Roadmap",
+    "introduction": "Computer Vision Engineers develop algorithms for object detection, facial recognition, and more using AI.",
+    "key_skills": [
+      "Programming (Python)",
+      "OpenCV",
+      "Deep Learning (CNNs)",
+      "Image Processing",
+      "Math (Linear Algebra)",
+      "Model Deployment",
+      "Data Annotation"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS, EE, or AI",
+      "Certifications: OpenCV University, TensorFlow"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Python", "C++"],
+        "purpose": "Vision coding"
+      },
+      "Libraries": {
+        "items": ["OpenCV", "TensorFlow", "PyTorch"],
+        "purpose": "Image processing/ML"
+      },
+      "Tools": {
+        "items": ["Jupyter", "LabelImg"],
+        "purpose": "Experimentation/annotation"
+      },
+      "Hardware": {
+        "items": ["NVIDIA GPUs", "Raspberry Pi"],
+        "purpose": "Processing power"
+      },
+      "Cloud": {
+        "items": ["AWS Rekognition", "GCP Vision"],
+        "purpose": "Scalable vision"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Python, image processing basics.",
+      "OpenCV (6-12 Months): Use OpenCV, certify in TensorFlow.",
+      "Deep Learning (1-2 Years): Build CNNs, detect objects.",
+      "Intermediate (2-3 Years): Deploy models, optimize accuracy.",
+      "Professional (3-5 Years): Lead vision projects, integrate IoT.",
+      "Senior (5+ Years): Innovate vision algorithms, advise AI teams."
+    ],
+    "tips_for_advancement": [
+      "Build vision projects (e.g., face detection).",
+      "Stay updated with CVPR papers.",
+      "Join vision communities (e.g., OpenCV.org).",
+      "Focus on real-time processing."
+    ]
+  },
+  "content-strategist": {
+    "title": "Content Strategist Career Roadmap",
+    "introduction": "Content Strategists plan and manage digital content, aligning it with brand goals and user needs.",
+    "key_skills": [
+      "Content Planning",
+      "Writing & Editing",
+      "SEO Basics",
+      "Analytics (Google)",
+      "CMS Management",
+      "Storytelling",
+      "Collaboration"
+    ],
+    "educational_background": [
+      "Bachelor’s in Communications, Marketing, or English",
+      "Certifications: HubSpot Content Marketing, Google Analytics"
+    ],
+    "technologies_and_tools": {
+      "CMS": {
+        "items": ["WordPress", "Drupal"],
+        "purpose": "Content management"
+      },
+      "Analytics": {
+        "items": ["Google Analytics", "Hotjar"],
+        "purpose": "Audience insights"
+      },
+      "SEO": {
+        "items": ["SEMrush", "Yoast"],
+        "purpose": "Content optimization"
+      },
+      "Planning": {
+        "items": ["Trello", "Airtable"],
+        "purpose": "Strategy organization"
+      },
+      "Writing": {
+        "items": ["Grammarly", "Hemingway"],
+        "purpose": "Content quality"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn writing, SEO fundamentals.",
+      "Tools (6-12 Months): Use WordPress, certify in HubSpot.",
+      "Intermediate (1-2 Years): Plan content, analyze performance.",
+      "Advanced (2-3 Years): Develop multi-channel strategies, refine voice.",
+      "Professional (3-5 Years): Lead content teams, align with marketing.",
+      "Senior (5+ Years): Define content vision, mentor strategists."
+    ],
+    "tips_for_advancement": [
+      "Build a content portfolio.",
+      "Stay updated with content trends.",
+      "Network at Content Marketing World.",
+      "Focus on user personas."
+    ]
+  },
+  "crm-developer": {
+    "title": "CRM Developer Career Roadmap",
+    "introduction": "CRM Developers design, develop, and maintain CRM platforms like Salesforce, Microsoft Dynamics, or HubSpot, tailoring them to meet organizational needs. This role blends programming, database management, and business process understanding to create solutions that drive customer engagement and operational efficiency.",
+    "key_skills": [
+      "Programming Languages: Apex (Salesforce), C# (Dynamics), JavaScript for custom scripting.",
+      "CRM Platforms: Expertise in Salesforce, Microsoft Dynamics 365, or HubSpot.",
+      "Database Management: SQL for querying and managing customer data.",
+      "API Integration: Connecting CRM systems with external tools via REST or SOAP.",
+      "Business Process Automation: Designing workflows, triggers, and rules.",
+      "User Interface Customization: Creating intuitive dashboards and forms.",
+      "Problem-Solving: Adapting CRM to unique business requirements.",
+      "Soft Skills: Communication with stakeholders, teamwork, and customer focus."
+    ],
+    "educational_background": [
+      "Formal Education: Bachelor’s degree in Computer Science, Information Technology, or Business Information Systems.",
+      "Alternative Paths: Self-taught through online courses (e.g., Trailhead for Salesforce), coding bootcamps, or associate degrees in IT.",
+      "Certifications: Salesforce: Platform Developer I, Administrator. Microsoft: Dynamics 365 Fundamentals, Power Platform Developer. HubSpot: Developer Certification."
+    ],
+    "technologies_and_tools": {
+      "Platforms": {
+        "items": ["Salesforce", "Dynamics 365", "HubSpot"],
+        "purpose": "Core CRM systems"
+      },
+      "Languages": {
+        "items": ["Apex", "C#", "JavaScript", "Python"],
+        "purpose": "Custom development"
+      },
+      "Databases": {
+        "items": ["SQL Server", "Salesforce SOQL", "MySQL"],
+        "purpose": "Data storage and querying"
+      },
+      "APIs": {
+        "items": ["REST", "SOAP", "GraphQL"],
+        "purpose": "Integration with external systems"
+      },
+      "Development Tools": {
+        "items": ["Visual Studio Code", "Salesforce DX", "Power Apps"],
+        "purpose": "Coding and customization"
+      },
+      "Automation": {
+        "items": ["Flow (Power Automate)", "Process Builder"],
+        "purpose": "Workflow automation"
+      },
+      "Version Control": {
+        "items": ["Git", "GitHub", "Bitbucket"],
+        "purpose": "Code management"
+      },
+      "Testing": {
+        "items": ["Postman", "Apex Test Classes"],
+        "purpose": "API and functionality testing"
+      }
+    },
+    "career_roadmap": [
+      "Foundation (0-6 Months): Learn the basics of a CRM platform (start with Salesforce or Dynamics 365). Understand CRM concepts: leads, opportunities, accounts, and contacts. Study a core language: Apex for Salesforce or C#. Complete beginner trails on Salesforce Trailhead or Microsoft Learn.",
+      "Core Skills (6-12 Months): Master database basics with SQL and platform-specific querying (e.g., SOQL). Build simple customizations: forms, fields, and dashboards. Practice version control with Git; commit small projects to GitHub. Earn an entry-level certification (e.g., Salesforce Administrator).",
+      "Intermediate Development (1-2 Years): Develop custom scripts and triggers (e.g., Apex triggers, C# plugins). Integrate CRM with external systems using REST APIs (e.g., connect to email tools). Create automated workflows with tools like Flow or Process Builder. Build a portfolio project: a custom CRM module for a fictional business.",
+      "Specialization & Collaboration (2-3 Years): Specialize in a platform (e.g., Salesforce Sales Cloud or Dynamics Customer Service). Contribute to open-source CRM plugins or community projects (e.g., Salesforce AppExchange). Learn advanced API integration (e.g., GraphQL) and cloud deployment (e.g., Heroku). Obtain a developer certification (e.g., Salesforce Platform Developer I).",
+      "Professional Growth (3-5 Years): Lead CRM customization projects, working with business analysts and stakeholders. Optimize CRM performance: data deduplication, query efficiency. Explore cross-platform skills (e.g., HubSpot alongside Salesforce). Secure a junior CRM Developer role, then advance to mid-level positions.",
+      "Senior Level (5+ Years): Architect CRM solutions for large organizations, integrating multiple systems. Mentor junior developers and lead training sessions on CRM best practices. Innovate with emerging tech: AI-driven CRM features, low-code platforms. Transition to roles like CRM Architect or Technical Consultant if desired."
+    ],
+    "tips_for_advancement": [
+      "Stay Platform-Certified: Regularly update certifications as platforms evolve (e.g., Salesforce releases).",
+      "Build a Portfolio: Showcase custom CRM solutions on GitHub or a personal site.",
+      "Network: Join CRM communities (e.g., Salesforce Trailblazer, Dynamics User Group).",
+      "Learn Business Domains: Understand sales, marketing, or service processes to align CRM solutions.",
+      "Explore Low-Code: Master tools like Salesforce Lightning or Power Apps for rapid development.",
+      "Stay Updated: Follow CRM blogs (e.g., Salesforce Ben, Dynamics Community) for trends like AI integration."
+    ]
+  },
+  "cybersecurity-engineer": {
+    "title": "Cybersecurity Engineer Career Roadmap",
+    "introduction": "Cybersecurity Engineers design and implement security measures, respond to breaches, and ensure data integrity in an era of increasing cyber risks.",
+    "key_skills": [
+      "Network Security (firewalls, VPNs)",
+      "Programming (Python, C++)",
+      "Ethical Hacking (penetration testing)",
+      "Cryptography (encryption, hashing)",
+      "Incident Response",
+      "Risk Assessment",
+      "Compliance (e.g., GDPR)"
+    ],
+    "educational_background": [
+      "Bachelor’s in Computer Science or Cybersecurity",
+      "Certifications: CISSP, CEH, CompTIA Security+"
+    ],
+    "technologies_and_tools": {
+      "Security": {
+        "items": ["Firewalls", "IDS/IPS", "SIEM (Splunk)"],
+        "purpose": "Threat detection/prevention"
+      },
+      "Programming": {
+        "items": ["Python", "C++", "Bash"],
+        "purpose": "Scripting and automation"
+      },
+      "OS": {
+        "items": ["Linux", "Windows Server"],
+        "purpose": "System administration"
+      },
+      "Penetration": {
+        "items": ["Metasploit", "Burp Suite", "Kali Linux"],
+        "purpose": "Vulnerability testing"
+      },
+      "Cloud": {
+        "items": ["AWS Shield", "Azure Sentinel"],
+        "purpose": "Cloud security"
+      }
+    },
+    "career_roadmap": [
+      "Foundation (0-6 Months): Learn networking, OS basics.",
+      "Security Basics (6-12 Months): Study encryption, firewalls, CompTIA Security+.",
+      "Hacking Skills (1-2 Years): Practice penetration testing, CTF challenges.",
+      "Intermediate (2-3 Years): Certify (CEH), work in security ops.",
+      "Advanced (3-5 Years): Specialize (e.g., malware analysis), pursue CISSP.",
+      "Leadership (5+ Years): Lead security teams, become CISO."
+    ],
+    "tips_for_advancement": [
+      "Stay ahead of threats via blogs (e.g., Krebs on Security).",
+      "Participate in Bug Bounty programs.",
+      "Network at DEF CON or Black Hat.",
+      "Focus on cloud security trends."
+    ]
+  },
+  "data-analyst": {
+    "title": "Data Analyst Career Roadmap",
+    "introduction": "Data Analysts collect, process, and visualize data to provide actionable insights for organizations.",
+    "key_skills": [
+      "SQL",
+      "Data Visualization",
+      "Statistics",
+      "Excel",
+      "Programming (Python)",
+      "Reporting",
+      "Critical Thinking"
+    ],
+    "educational_background": [
+      "Bachelor’s in Stats, CS, or Business",
+      "Certifications: Google Data Analytics, Microsoft DA-100"
+    ],
+    "technologies_and_tools": {
+      "Querying": {
+        "items": ["SQL", "Excel"],
+        "purpose": "Data extraction"
+      },
+      "Visualization": {
+        "items": ["Tableau", "Power BI", "Google Data Studio"],
+        "purpose": "Dashboards"
+      },
+      "Languages": {
+        "items": ["Python", "R"],
+        "purpose": "Analysis scripting"
+      },
+      "Stats": {
+        "items": ["SPSS", "SAS"],
+        "purpose": "Statistical analysis"
+      },
+      "Tools": {
+        "items": ["Google Sheets", "Jupyter"],
+        "purpose": "Data manipulation"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn SQL, Excel, stats basics.",
+      "Visualization (6-12 Months): Use Tableau, certify in Google.",
+      "Intermediate (1-2 Years): Script with Python, build reports.",
+      "Specialization (2-3 Years): Focus on finance or marketing analytics.",
+      "Professional (3-5 Years): Lead analysis, advise strategy.",
+      "Senior (5+ Years): Design analytics frameworks, mentor."
+    ],
+    "tips_for_advancement": [
+      "Build a dashboard portfolio.",
+      "Learn storytelling with data.",
+      "Join data analyst meetups.",
+      "Stay updated with BI tools."
+    ]
+  },
+  "data-engineer": {
+    "title": "Data Engineer Career Roadmap",
+    "introduction": "Data Engineers design and maintain data infrastructure, ensuring data is accessible, reliable, and scalable for analysis.",
+    "key_skills": [
+      "Data Pipelines (ETL)",
+      "Programming (Python, Java)",
+      "Databases (SQL, NoSQL)",
+      "Big Data (Hadoop, Spark)",
+      "Cloud Platforms (GCP)",
+      "Data Modeling",
+      "Performance Tuning"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS, Data Science, or Engineering",
+      "Certifications: Google Data Engineer, AWS Big Data"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Python", "Java", "Scala"],
+        "purpose": "Data processing"
+      },
+      "Big Data": {
+        "items": ["Hadoop", "Spark", "Kafka"],
+        "purpose": "Large-scale data handling"
+      },
+      "Databases": {
+        "items": ["PostgreSQL", "MongoDB", "Cassandra"],
+        "purpose": "Data storage"
+      },
+      "Cloud": {
+        "items": ["AWS Redshift", "GCP BigQuery"],
+        "purpose": "Scalable data solutions"
+      },
+      "Orchestration": {
+        "items": ["Airflow", "Luigi"],
+        "purpose": "Workflow management"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn SQL, Python basics.",
+      "Pipelines (6-12 Months): Build ETL with Airflow, certify.",
+      "Big Data (1-2 Years): Use Spark, manage cloud DBs.",
+      "Advanced (2-3 Years): Optimize pipelines, learn Kafka.",
+      "Professional (3-5 Years): Architect data systems, scale solutions.",
+      "Senior (5+ Years): Lead data teams, innovate storage."
+    ],
+    "tips_for_advancement": [
+      "Focus on data quality.",
+      "Learn streaming data (e.g., Kafka).",
+      "Contribute to Apache projects.",
+      "Attend data conferences."
+    ]
+  },
+  "data-scientist": {
+    "title": "Data Scientist Career Roadmap",
+    "introduction": "Data Scientists analyze vast datasets to solve business problems, predict trends, and inform strategies using statistics, machine learning, and visualization.",
+    "key_skills": [
+      "Mathematics (statistics, probability, linear algebra)",
+      "Programming (Python, R, SQL)",
+      "Data Wrangling (cleaning, preprocessing)",
+      "Machine Learning (supervised, unsupervised)",
+      "Data Visualization (charts, dashboards)",
+      "Domain Knowledge (e.g., finance, healthcare)",
+      "Communication (presenting insights)"
+    ],
+    "educational_background": [
+      "Bachelor’s in Computer Science, Statistics, or Math",
+      "Master’s/PhD often preferred for advanced roles",
+      "Certifications: Google Data Analytics, Microsoft Certified: Data Scientist"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Python", "R", "SQL", "Julia"],
+        "purpose": "Data analysis and modeling"
+      },
+      "Libraries": {
+        "items": ["Pandas", "NumPy", "Scikit-learn", "TensorFlow"],
+        "purpose": "Data manipulation and ML"
+      },
+      "Visualization": {
+        "items": ["Matplotlib", "Seaborn", "Tableau", "Power BI"],
+        "purpose": "Insightful dashboards"
+      },
+      "Big Data": {
+        "items": ["Hadoop", "Spark", "Kafka"],
+        "purpose": "Processing large datasets"
+      },
+      "Cloud": {
+        "items": ["AWS Sagemaker", "GCP BigQuery", "Azure ML"],
+        "purpose": "Scalable data solutions"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Python/R, basic stats, and SQL.",
+      "Data Skills (6-12 Months): Master data wrangling with Pandas, visualization with Tableau.",
+      "ML Foundations (1-2 Years): Study supervised/unsupervised ML, practice on Kaggle.",
+      "Advanced Topics (2-3 Years): Explore deep learning, big data tools like Spark.",
+      "Professional Entry (3-5 Years): Build portfolio, certify, land data analyst role.",
+      "Expertise (5+ Years): Lead ML projects, specialize (e.g., NLP), move to Data Science Manager."
+    ],
+    "tips_for_advancement": [
+      "Compete in Kaggle for practical experience.",
+      "Publish insights on Medium or LinkedIn.",
+      "Learn storytelling to bridge tech and business.",
+      "Stay updated with AI/ML advancements."
+    ]
+  },
+  "database-administrator": {
+    "title": "Database Administrator Career Roadmap",
+    "introduction": "Database Administrators (DBAs) oversee data systems, maintaining their integrity and optimizing access for organizations.",
+    "key_skills": [
+      "SQL/NoSQL",
+      "Database Design",
+      "Performance Tuning",
+      "Backup/Recovery",
+      "Security (encryption)",
+      "Scripting (Python)",
+      "Cloud DB Management"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or IT",
+      "Certifications: Oracle DBA, Microsoft SQL Server"
+    ],
+    "technologies_and_tools": {
+      "DBMS": {
+        "items": ["MySQL", "PostgreSQL", "Oracle", "MongoDB"],
+        "purpose": "Database management"
+      },
+      "Monitoring": {
+        "items": ["Nagios", "SolarWinds", "Zabbix"],
+        "purpose": "Performance tracking"
+      },
+      "Scripting": {
+        "items": ["Python", "Bash", "PowerShell"],
+        "purpose": "Automation"
+      },
+      "Cloud": {
+        "items": ["AWS RDS", "Azure SQL", "GCP BigTable"],
+        "purpose": "Scalable databases"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn SQL, relational DB concepts.",
+      "DBMS Skills (6-12 Months): Master MySQL or Oracle, certify.",
+      "Optimization (1-2 Years): Tune performance, secure data.",
+      "Advanced (2-3 Years): Study NoSQL, cloud DBs.",
+      "Professional (3-5 Years): Start as junior DBA, manage systems.",
+      "Senior (5+ Years): Lead DB teams, design architectures."
+    ],
+    "tips_for_advancement": [
+      "Automate with scripts.",
+      "Learn cloud DB trends.",
+      "Focus on data compliance.",
+      "Network with IT pros."
+    ]
+  },
+  "devops-engineer": {
+    "title": "DevOps Engineer Career Roadmap",
+    "introduction": "DevOps Engineers streamline software development by automating infrastructure, deployments, and monitoring, fostering collaboration between developers and IT operations.",
+    "key_skills": [
+      "Automation (CI/CD pipelines)",
+      "Scripting (Bash, Python)",
+      "Cloud Platforms (AWS, Azure)",
+      "Containerization (Docker, Kubernetes)",
+      "Infrastructure as Code (Terraform)",
+      "Monitoring (Prometheus)",
+      "Collaboration & Communication"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS, IT, or related field",
+      "Certifications: AWS DevOps Engineer, Docker Certified Associate"
+    ],
+    "technologies_and_tools": {
+      "CI/CD": {
+        "items": ["Jenkins", "GitLab CI", "CircleCI"],
+        "purpose": "Continuous integration/deployment"
+      },
+      "Cloud": {
+        "items": ["AWS", "Azure", "GCP"],
+        "purpose": "Infrastructure management"
+      },
+      "Containers": {
+        "items": ["Docker", "Kubernetes", "Podman"],
+        "purpose": "Application packaging"
+      },
+      "IaC": {
+        "items": ["Terraform", "Ansible", "CloudFormation"],
+        "purpose": "Infrastructure automation"
+      },
+      "Monitoring": {
+        "items": ["Prometheus", "Grafana", "ELK Stack"],
+        "purpose": "System health tracking"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Linux, Git, and basic scripting.",
+      "CI/CD (6-12 Months): Set up Jenkins pipelines, certify in AWS.",
+      "Containers (1-2 Years): Master Docker, deploy with Kubernetes.",
+      "IaC (2-3 Years): Automate with Terraform, manage cloud resources.",
+      "Professional (3-5 Years): Lead DevOps projects, optimize workflows.",
+      "Senior (5+ Years): Design scalable systems, mentor teams."
+    ],
+    "tips_for_advancement": [
+      "Automate repetitive tasks.",
+      "Stay updated with DevOps trends (e.g., GitOps).",
+      "Contribute to open-source CI/CD tools.",
+      "Network at DevOpsDays events."
+    ]
+  },
+  "devsecops-engineer": {
+    "title": "DevSecOps Engineer Career Roadmap",
+    "introduction": "DevSecOps Engineers integrate security into CI/CD pipelines, ensuring safe and rapid software delivery.",
+    "key_skills": [
+      "DevOps (CI/CD)",
+      "Security (SAST)",
+      "Programming (Python)",
+      "Cloud (AWS)",
+      "Container Security",
+      "Automation",
+      "Compliance"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Cybersecurity",
+      "Certifications: AWS DevOps, Snyk Security"
+    ],
+    "technologies_and_tools": {
+      "CI/CD": {
+        "items": ["Jenkins", "GitLab CI"],
+        "purpose": "Continuous delivery"
+      },
+      "Security": {
+        "items": ["Snyk", "OWASP ZAP"],
+        "purpose": "Vulnerability scanning"
+      },
+      "Containers": {
+        "items": ["Docker", "Kubernetes"],
+        "purpose": "Secure packaging"
+      },
+      "Cloud": {
+        "items": ["AWS", "Azure"],
+        "purpose": "Infrastructure"
+      },
+      "Automation": {
+        "items": ["Ansible", "Terraform"],
+        "purpose": "Secure configuration"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn DevOps, security basics.",
+      "Tools (6-12 Months): Use Jenkins, certify in AWS.",
+      "Intermediate (1-2 Years): Secure Docker, scan with Snyk.",
+      "Advanced (2-3 Years): Automate security, ensure compliance.",
+      "Professional (3-5 Years): Lead DevSecOps, optimize pipelines.",
+      "Senior (5+ Years): Architect secure systems, mentor."
+    ],
+    "tips_for_advancement": [
+      "Master secure coding.",
+      "Stay updated with DevSecOps trends.",
+      "Attend security DevOps events.",
+      "Focus on zero-trust pipelines."
+    ]
+  },
+  "digital-marketing-manager": {
+    "title": "Digital Marketing Manager Career Roadmap",
+    "introduction": "Digital Marketing Managers craft strategies to promote products/services via social media, SEO, and more.",
+    "key_skills": [
+      "SEO/SEM",
+      "Social Media Marketing",
+      "Content Creation",
+      "Analytics",
+      "Campaign Management",
+      "Creativity",
+      "PPC Advertising"
+    ],
+    "educational_background": [
+      "Bachelor’s in Marketing or Communications",
+      "Certifications: Google Ads, HubSpot"
+    ],
+    "technologies_and_tools": {
+      "Social Media": {
+        "items": ["Facebook Ads", "Hootsuite"],
+        "purpose": "Audience engagement"
+      },
+      "SEO/SEM": {
+        "items": ["Google Ads", "SEMrush"],
+        "purpose": "Search optimization"
+      },
+      "Analytics": {
+        "items": ["Google Analytics", "Adobe Analytics"],
+        "purpose": "Performance tracking"
+      },
+      "Content": {
+        "items": ["Canva", "WordPress"],
+        "purpose": "Visuals and blogging"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn SEO, social media basics.",
+      "Skills (6-12 Months): Certify in Google Ads, analyze data.",
+      "Campaigns (1-2 Years): Run small campaigns, use analytics.",
+      "Intermediate (2-3 Years): Manage multi-channel strategies.",
+      "Professional (3-5 Years): Lead marketing teams, optimize ROI.",
+      "Senior (5+ Years): Strategize for brands, become CMO."
+    ],
+    "tips_for_advancement": [
+      "Experiment with A/B testing.",
+      "Stay updated with algorithm changes.",
+      "Build a personal brand online.",
+      "Network at marketing events."
+    ]
+  },
+  "embedded-systems-engineer": {
+    "title": "Embedded Systems Engineer Career Roadmap",
+    "introduction": "Embedded Systems Engineers develop firmware and software for microcontrollers in devices like appliances and vehicles.",
+    "key_skills": [
+      "Programming (C, Assembly)",
+      "Microcontrollers (ARM)",
+      "RTOS (Real-Time OS)",
+      "Hardware Debugging",
+      "Protocols (I2C, SPI)",
+      "Low-Level Optimization",
+      "Electronics Basics"
+    ],
+    "educational_background": [
+      "Bachelor’s in Electrical Engineering or CS",
+      "Certifications: Embedded Systems Certificate (Coursera)"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["C", "C++", "Assembly"],
+        "purpose": "Firmware coding"
+      },
+      "Microcontrollers": {
+        "items": ["ARM", "PIC", "AVR"],
+        "purpose": "Device control"
+      },
+      "Tools": {
+        "items": ["Keil", "IAR Embedded Workbench"],
+        "purpose": "Development environments"
+      },
+      "RTOS": {
+        "items": ["FreeRTOS", "Zephyr"],
+        "purpose": "Real-time scheduling"
+      },
+      "Debugging": {
+        "items": ["JTAG", "Oscilloscopes"],
+        "purpose": "Hardware troubleshooting"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn C, electronics fundamentals.",
+      "Hardware (6-12 Months): Program microcontrollers, use Keil.",
+      "RTOS (1-2 Years): Implement FreeRTOS, debug with JTAG.",
+      "Intermediate (2-3 Years): Optimize code, certify.",
+      "Professional (3-5 Years): Design embedded systems, test hardware.",
+      "Senior (5+ Years): Lead firmware projects, innovate designs."
+    ],
+    "tips_for_advancement": [
+      "Build personal projects (e.g., IoT).",
+      "Stay updated with MCU trends.",
+      "Join IEEE Embedded groups.",
+      "Focus on power efficiency."
+    ]
+  },
+  "erp-consultant": {
+    "title": "ERP Consultant Career Roadmap",
+    "introduction": "ERP Consultants bridge technology and business by configuring, customizing, and supporting ERP systems such as SAP, Oracle NetSuite, or Microsoft Dynamics. This career involves understanding organizational needs, tailoring software solutions, and training users to maximize efficiency and data-driven decision-making.",
+    "key_skills": [
+      "ERP Platforms: Proficiency in SAP, Oracle, Microsoft Dynamics, or Odoo.",
+      "Business Process Analysis: Mapping workflows for finance, procurement, or manufacturing.",
+      "Programming & Scripting: SQL, ABAP (SAP), or Python for customization.",
+      "Project Management: Leading implementations and upgrades.",
+      "Data Migration: Importing and transforming legacy data.",
+      "Training & Communication: Educating clients and stakeholders.",
+      "Problem-Solving: Troubleshooting system issues and optimizing performance.",
+      "Soft Skills: Stakeholder management, adaptability, and consulting mindset."
+    ],
+    "educational_background": [
+      "Formal Education: Bachelor’s degree in Business Administration, Information Systems, Computer Science, or related fields.",
+      "Alternative Paths: Self-taught via online courses (e.g., SAP Learning Hub, Microsoft Learn), certifications, or an MBA with a tech focus.",
+      "Certifications: SAP: Certified Application Associate (e.g., SAP S/4HANA). Oracle: NetSuite ERP Consultant Certification. Microsoft: Dynamics 365 Business Central Functional Consultant."
+    ],
+    "technologies_and_tools": {
+      "ERP Platforms": {
+        "items": ["SAP S/4HANA", "Oracle NetSuite", "Dynamics 365"],
+        "purpose": "Core ERP systems"
+      },
+      "Languages": {
+        "items": ["SQL", "ABAP (SAP)", "JavaScript", "Python"],
+        "purpose": "Customization and queries"
+      },
+      "Databases": {
+        "items": ["Oracle DB", "SQL Server", "HANA"],
+        "purpose": "Data management"
+      },
+      "Integration": {
+        "items": ["REST APIs", "OData", "Middleware (e.g., MuleSoft)"],
+        "purpose": "Connecting ERP with other systems"
+      },
+      "Development Tools": {
+        "items": ["SAP Fiori", "Visual Studio", "NetSuite SuiteScript"],
+        "purpose": "Configuration and coding"
+      },
+      "Project Management": {
+        "items": ["Jira", "MS Project", "Asana"],
+        "purpose": "Implementation tracking"
+      },
+      "Data Tools": {
+        "items": ["Excel", "Talend", "Power BI"],
+        "purpose": "Data migration and reporting"
+      },
+      "Documentation": {
+        "items": ["Confluence", "Visio"],
+        "purpose": "Process mapping and training"
+      }
+    },
+    "career_roadmap": [
+      "Foundation (0-6 Months): Learn ERP basics: Understand modules like finance, HR, and supply chain. Choose a platform (e.g., SAP or Dynamics 365) and explore its ecosystem. Study SQL for data handling and basic business processes. Complete introductory courses (e.g., SAP Learning Hub’s free tier).",
+      "Core Skills (6-12 Months): Dive into a specific ERP system: Configure basic settings and modules. Learn scripting: ABAP for SAP or JavaScript for NetSuite. Practice data migration using Excel or simple ETL tools. Earn an entry-level certification (e.g., Dynamics 365 Fundamentals).",
+      "Intermediate Expertise (1-2 Years): Master business process mapping: Use Visio to document workflows. Customize ERP systems: Build reports, dashboards, or small scripts. Gain project experience: Assist in implementations or upgrades. Build a portfolio: Document a mock ERP setup for a fictional company.",
+      "Specialization & Implementation (2-3 Years): Specialize in a domain: Finance (SAP FI), Manufacturing (Dynamics SCM), etc. Lead small implementation phases: Data migration, user training. Integrate ERP with external tools using APIs (e.g., connect to a CRM). Obtain a professional certification (e.g., SAP S/4HANA Consultant).",
+      "Professional Growth (3-5 Years): Manage full ERP implementations: Scope, design, and deployment. Train end-users and create detailed documentation. Optimize systems: Address performance issues, streamline processes. Secure a junior ERP Consultant role, advancing to mid-level positions.",
+      "Senior Level (5+ Years): Architect end-to-end ERP solutions for large enterprises. Advise clients on ERP strategy, upgrades, and cloud migration. Mentor junior consultants and lead cross-functional teams. Transition to roles like ERP Solution Architect or Practice Lead."
+    ],
+    "tips_for_advancement": [
+      "Stay Certified: Renew certifications as ERP platforms evolve (e.g., SAP’s annual updates).",
+      "Build Industry Knowledge: Specialize in sectors like retail, healthcare, or manufacturing.",
+      "Network: Join ERP user groups (e.g., SAP Community, NetSuite User Group).",
+      "Master Cloud ERP: Focus on cloud-based systems like Oracle Cloud or Dynamics 365 online.",
+      "Enhance Soft Skills: Develop negotiation and presentation skills for client interactions.",
+      "Stay Updated: Follow ERP blogs (e.g., ERP Focus, Dynamics 365 Community) for trends like AI in ERP."
+    ]
+  },
+  "ethical-hacker": {
+    "title": "Ethical Hacker Career Roadmap",
+    "introduction": "Ethical Hackers, also known as penetration testers or white hat hackers, simulate cyberattacks to uncover weaknesses in networks, applications, and systems. Working legally with permission, they help organizations strengthen their defenses, blending technical expertise with creative problem-solving to stay one step ahead of cybercriminals.",
+    "key_skills": [
+      "Ethical Hacking Techniques: Penetration testing, vulnerability assessment, and exploitation.",
+      "Programming: Python, Bash, or C for scripting and exploit development.",
+      "Networking: Understanding TCP/IP, DNS, and network protocols.",
+      "Security Tools: Proficiency with tools like Metasploit, Burp Suite, and Nmap.",
+      "Web Security: Knowledge of OWASP Top 10 vulnerabilities (e.g., SQL injection, XSS).",
+      "Social Engineering: Phishing and pretexting to test human vulnerabilities.",
+      "Problem-Solving: Thinking like a hacker to find creative entry points.",
+      "Soft Skills: Report writing, communication with clients, and ethical judgment."
+    ],
+    "educational_background": [
+      "Formal Education: Bachelor’s degree in Cybersecurity, Computer Science, or Information Technology (optional but beneficial).",
+      "Alternative Paths: Self-taught via online platforms (e.g., TryHackMe, Hack The Box), bootcamps, or community college IT programs.",
+      "Certifications: CEH (Certified Ethical Hacker) by EC-Council. OSCP (Offensive Security Certified Professional) by Offensive Security. CompTIA PenTest+."
+    ],
+    "technologies_and_tools": {
+      "Penetration Tools": {
+        "items": ["Metasploit", "Burp Suite", "Kali Linux"],
+        "purpose": "Exploitation and testing"
+      },
+      "Languages": {
+        "items": ["Python", "Bash", "Ruby", "PowerShell"],
+        "purpose": "Scripting and automation"
+      },
+      "Networking": {
+        "items": ["Nmap", "Wireshark", "Aircrack-ng"],
+        "purpose": "Reconnaissance and analysis"
+      },
+      "Web Security": {
+        "items": ["OWASP ZAP", "SQLmap", "Nikto"],
+        "purpose": "Web app vulnerability testing"
+      },
+      "Forensics": {
+        "items": ["Autopsy", "Volatility"],
+        "purpose": "Post-exploitation analysis"
+      },
+      "Cloud Security": {
+        "items": ["AWS Security Tools", "Azure Sentinel"],
+        "purpose": "Cloud penetration testing"
+      },
+      "Monitoring": {
+        "items": ["Nessus", "OpenVAS"],
+        "purpose": "Vulnerability scanning"
+      },
+      "Social Engineering": {
+        "items": ["SET (Social Engineering Toolkit)", "Maltego"],
+        "purpose": "Phishing and intelligence"
+      }
+    },
+    "career_roadmap": [
+      "Foundation (0-6 Months): Learn networking basics: TCP/IP, subnetting, and OSI model. Study operating systems (Linux and Windows) and command-line usage. Explore cybersecurity fundamentals: CIA triad, common threats. Practice on platforms like TryHackMe or Hack The Box (beginner rooms).",
+      "Core Skills (6-12 Months): Master reconnaissance tools: Use Nmap and Wireshark for network scanning. Learn Python or Bash for basic scripting (e.g., automate scans). Understand web vulnerabilities: Practice SQL injection and XSS on labs like DVWA (Damn Vulnerable Web App). Earn an entry-level certification (e.g., CompTIA Security+ or CEH).",
+      "Intermediate Hacking (1-2 Years): Dive into penetration testing: Use Metasploit to exploit systems in legal labs. Test web apps with Burp Suite: Intercept traffic, find flaws. Practice social engineering: Simulate phishing with SET in controlled environments. Build a home lab (e.g., VirtualBox with Kali and vulnerable VMs).",
+      "Specialization & Certification (2-3 Years): Specialize in an area: Network security, web apps, or cloud hacking. Pursue OSCP: Complete the rigorous Penetration Testing with Kali Linux course. Participate in Capture The Flag (CTF) challenges on platforms like CTFtime. Start contributing to bug bounty programs (e.g., HackerOne, Bugcrowd).",
+      "Professional Growth (3-5 Years): Secure a junior penetration tester or ethical hacker role. Conduct full-scope pen tests: Recon, exploitation, reporting. Write detailed reports: Translate technical findings for non-technical clients. Expand skills to cloud platforms (e.g., AWS penetration testing).",
+      "Senior Level (5+ Years): Lead penetration testing engagements for large organizations. Develop custom exploits or tools, sharing them with the community (e.g., GitHub). Mentor junior hackers and teach at workshops or conferences. Transition to roles like Security Architect or Red Team Lead."
+    ],
+    "tips_for_advancement": [
+      "Stay Legal: Always obtain explicit permission before testing systems.",
+      "Build a Portfolio: Document CTF write-ups or bug bounty successes on a blog or GitHub.",
+      "Network: Attend cybersecurity events (e.g., DEF CON, Black Hat, local OWASP meetups).",
+      "Stay Updated: Follow exploit databases (e.g., Exploit-DB) and security blogs (e.g., Krebs on Security).",
+      "Specialize: Focus on niches like IoT hacking, mobile apps, or red teaming.",
+      "Practice Continuously: Use platforms like Hack The Box or VulnHub to hone skills."
+    ]
+  },
+  "firmware-engineer": {
+    "title": "Firmware Engineer Career Roadmap",
+    "introduction": "Firmware Engineers write low-level code for devices like appliances and IoT gadgets.",
+    "key_skills": [
+      "Programming (C, C++)",
+      "Microcontrollers",
+      "RTOS",
+      "Debugging",
+      "Protocols (I2C)",
+      "Optimization",
+      "Hardware Knowledge"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or EE",
+      "Certifications: ARM Embedded, FreeRTOS"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["C", "C++", "Assembly"],
+        "purpose": "Firmware coding"
+      },
+      "Microcontrollers": {
+        "items": ["STM32", "ESP32"],
+        "purpose": "Device control"
+      },
+      "RTOS": {
+        "items": ["FreeRTOS", "Zephyr"],
+        "purpose": "Real-time tasks"
+      },
+      "Tools": {
+        "items": ["Keil", "PlatformIO"],
+        "purpose": "Development"
+      },
+      "Debugging": {
+        "items": ["JTAG", "Logic Analyzers"],
+        "purpose": "Troubleshooting"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn C, hardware basics.",
+      "Firmware (6-12 Months): Program STM32, certify in ARM.",
+      "Intermediate (1-2 Years): Use FreeRTOS, debug with JTAG.",
+      "Advanced (2-3 Years): Optimize firmware, secure devices.",
+      "Professional (3-5 Years): Lead firmware teams, innovate.",
+      "Senior (5+ Years): Architect firmware systems, mentor."
+    ],
+    "tips_for_advancement": [
+      "Build IoT devices.",
+      "Stay updated with MCU trends.",
+      "Join firmware forums.",
+      "Focus on power efficiency."
+    ]
+  },
+  "frontend-developer": {
+    "title": "Frontend Developer Career Roadmap",
+    "introduction": "Frontend Developers focus on the user-facing side of websites and apps, ensuring seamless, visually appealing experiences.",
+    "key_skills": [
+      "HTML/CSS/JavaScript",
+      "Frameworks (React, Vue)",
+      "Responsive Design",
+      "Accessibility (WCAG)",
+      "Browser Debugging",
+      "UI Libraries",
+      "Performance Optimization"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or self-taught/bootcamp",
+      "Certifications: JavaScript Developer (W3Schools)"
+    ],
+    "technologies_and_tools": {
+      "Core": {
+        "items": ["HTML", "CSS", "JavaScript"],
+        "purpose": "Web foundations"
+      },
+      "Frameworks": {
+        "items": ["React", "Vue.js", "Angular"],
+        "purpose": "Dynamic UIs"
+      },
+      "Tools": {
+        "items": ["Webpack", "Vite", "npm"],
+        "purpose": "Build and package"
+      },
+      "Design": {
+        "items": ["Sass", "Tailwind CSS"],
+        "purpose": "Styling"
+      },
+      "Debugging": {
+        "items": ["Chrome DevTools", "Lighthouse"],
+        "purpose": "Performance tuning"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn HTML, CSS, JS basics.",
+      "Frameworks (6-12 Months): Master React, build responsive sites.",
+      "Intermediate (1-2 Years): Optimize with Webpack, certify.",
+      "Specialization (2-3 Years): Focus on accessibility or PWAs.",
+      "Professional (3-5 Years): Lead frontend teams, integrate APIs.",
+      "Senior (5+ Years): Architect UIs, mentor developers."
+    ],
+    "tips_for_advancement": [
+      "Build a portfolio site.",
+      "Learn Web3 basics.",
+      "Attend JS conferences (e.g., JSConf).",
+      "Optimize for mobile-first."
+    ]
+  },
+  "full-stack-developer": {
+    "title": "Full-Stack Developer Career Roadmap",
+    "introduction": "Full-Stack Developers handle frontend and backend, delivering end-to-end solutions with versatility.",
+    "key_skills": [
+      "HTML/CSS/JavaScript",
+      "Backend (Node.js, Python)",
+      "Databases (MongoDB)",
+      "Frameworks (React, Express)",
+      "DevOps Basics",
+      "API Integration",
+      "Problem-Solving"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or bootcamp",
+      "Certifications: MERN Stack (Udemy)"
+    ],
+    "technologies_and_tools": {
+      "Frontend": {
+        "items": ["React", "Vue.js", "HTML"],
+        "purpose": "User interfaces"
+      },
+      "Backend": {
+        "items": ["Node.js", "Django", "Ruby on Rails"],
+        "purpose": "Server logic"
+      },
+      "Databases": {
+        "items": ["MongoDB", "PostgreSQL", "Firebase"],
+        "purpose": "Data management"
+      },
+      "DevOps": {
+        "items": ["Docker", "AWS", "Git"],
+        "purpose": "Deployment"
+      },
+      "Tools": {
+        "items": ["VS Code", "Postman"],
+        "purpose": "Development workflow"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn HTML, CSS, JS, Node.js.",
+      "Frontend (6-12 Months): Build with React, certify.",
+      "Backend (1-2 Years): Create APIs, manage DBs.",
+      "Full-Stack (2-3 Years): Integrate stacks, deploy with Docker.",
+      "Professional (3-5 Years): Lead projects, optimize apps.",
+      "Senior (5+ Years): Architect full solutions, mentor."
+    ],
+    "tips_for_advancement": [
+      "Build end-to-end projects.",
+      "Learn cloud platforms.",
+      "Stay versatile with stacks.",
+      "Network at full-stack meetups."
+    ]
+  },
+  "game-developer": {
+    "title": "Game Developer Career Roadmap",
+    "introduction": "Game Developers create video games, blending programming, design, and storytelling for platforms like PC, consoles, and mobile.",
+    "key_skills": [
+      "Game Engines (Unity, Unreal)",
+      "Programming (C#, C++)",
+      "3D Modeling Basics",
+      "Physics Simulation",
+      "Multiplayer Networking",
+      "Game Design Principles",
+      "Optimization"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS, Game Design, or related",
+      "Certifications: Unity Certified Developer"
+    ],
+    "technologies_and_tools": {
+      "Engines": {
+        "items": ["Unity", "Unreal Engine", "Godot"],
+        "purpose": "Game creation"
+      },
+      "Languages": {
+        "items": ["C#", "C++", "Python"],
+        "purpose": "Scripting and logic"
+      },
+      "Graphics": {
+        "items": ["Blender", "Maya", "Photoshop"],
+        "purpose": "Asset creation"
+      },
+      "Networking": {
+        "items": ["Photon", "Mirror"],
+        "purpose": "Multiplayer functionality"
+      },
+      "IDEs": {
+        "items": ["Visual Studio", "JetBrains Rider"],
+        "purpose": "Coding environments"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn C#, explore Unity.",
+      "Prototypes (6-12 Months): Build 2D games, use Git.",
+      "3D Skills (1-2 Years): Create 3D games, learn Unreal.",
+      "Specialization (2-3 Years): Focus on multiplayer or VR, certify.",
+      "Professional (3-5 Years): Join studios, optimize games.",
+      "Senior (5+ Years): Lead game projects, design engines."
+    ],
+    "tips_for_advancement": [
+      "Share games on itch.io.",
+      "Attend GDC or local game jams.",
+      "Master shaders and physics.",
+      "Collaborate with artists."
+    ]
+  },
+  "gis-specialist": {
+    "title": "GIS Specialist Career Roadmap",
+    "introduction": "GIS Specialists manage and analyze spatial data for applications like urban planning and environmental monitoring.",
+    "key_skills": [
+      "GIS Software (ArcGIS)",
+      "Programming (Python)",
+      "Cartography",
+      "Spatial Analysis",
+      "Databases (PostGIS)",
+      "Remote Sensing",
+      "Data Visualization"
+    ],
+    "educational_background": [
+      "Bachelor’s in Geography, GIS, or CS",
+      "Certifications: Esri ArcGIS Desktop"
+    ],
+    "technologies_and_tools": {
+      "GIS": {
+        "items": ["ArcGIS", "QGIS"],
+        "purpose": "Mapping"
+      },
+      "Languages": {
+        "items": ["Python", "SQL"],
+        "purpose": "Data processing"
+      },
+      "Databases": {
+        "items": ["PostGIS", "SQLite"],
+        "purpose": "Spatial storage"
+      },
+      "Remote Sensing": {
+        "items": ["ENVI", "GRASS"],
+        "purpose": "Imagery analysis"
+      },
+      "Visualization": {
+        "items": ["Leaflet", "Mapbox"],
+        "purpose": "Interactive maps"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn ArcGIS, mapping basics.",
+      "Tools (6-12 Months): Use QGIS, certify in Esri.",
+      "Intermediate (1-2 Years): Analyze spatial data, script with Python.",
+      "Advanced (2-3 Years): Integrate remote sensing, build maps.",
+      "Professional (3-5 Years): Lead GIS projects, advise planning.",
+      "Senior (5+ Years): Innovate GIS solutions, mentor."
+    ],
+    "tips_for_advancement": [
+      "Build a GIS portfolio.",
+      "Stay updated with satellite tech.",
+      "Join GIS Stack Exchange.",
+      "Focus on 3D mapping."
+    ]
+  },
+  "graphic-designer": {
+    "title": "Graphic Designer Career Roadmap",
+    "introduction": "Graphic Designers produce artwork, logos, and layouts, enhancing brand identity across mediums.",
+    "key_skills": [
+      "Adobe Suite (Photoshop)",
+      "Typography",
+      "Color Theory",
+      "Illustration",
+      "Branding",
+      "Print Design",
+      "Client Communication"
+    ],
+    "educational_background": [
+      "Bachelor’s in Graphic Design or Art",
+      "Certifications: Adobe Certified Professional"
+    ],
+    "technologies_and_tools": {
+      "Design": {
+        "items": ["Photoshop", "Illustrator", "InDesign"],
+        "purpose": "Artwork creation"
+      },
+      "Prototyping": {
+        "items": ["Canva", "Figma"],
+        "purpose": "Quick mockups"
+      },
+      "3D": {
+        "items": ["Blender", "Cinema 4D"],
+        "purpose": "Advanced visuals"
+      },
+      "Collaboration": {
+        "items": ["Trello", "Dropbox"],
+        "purpose": "Project management"
+      },
+      "Print": {
+        "items": ["Prepress", "Acrobat"],
+        "purpose": "Print preparation"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Photoshop, design principles.",
+      "Tools (6-12 Months): Master Illustrator, certify in Adobe.",
+      "Portfolio (1-2 Years): Create logos, build a portfolio.",
+      "Intermediate (2-3 Years): Design for print, refine branding.",
+      "Professional (3-5 Years): Lead design projects, work with clients.",
+      "Senior (5+ Years): Define brand guidelines, mentor designers."
+    ],
+    "tips_for_advancement": [
+      "Showcase on Behance.",
+      "Stay updated with design trends.",
+      "Network at AIGA events.",
+      "Explore 3D design."
+    ]
+  },
+  "hardware-engineer": {
+    "title": "Hardware Engineer Career Roadmap",
+    "introduction": "Hardware Engineers create and test hardware like circuits, processors, and devices.",
+    "key_skills": [
+      "Circuit Design",
+      "PCB Layout",
+      "Programming (VHDL)",
+      "Electronics",
+      "Testing",
+      "Prototyping",
+      "Collaboration"
+    ],
+    "educational_background": [
+      "Bachelor’s in Electrical Engineering",
+      "Certifications: Altium Designer, FPGA Design"
+    ],
+    "technologies_and_tools": {
+      "Design": {
+        "items": ["Altium", "Eagle", "KiCAD"],
+        "purpose": "PCB creation"
+      },
+      "Languages": {
+        "items": ["VHDL", "Verilog"],
+        "purpose": "Hardware description"
+      },
+      "Simulation": {
+        "items": ["LTSpice", "ModelSim"],
+        "purpose": "Circuit testing"
+      },
+      "Hardware": {
+        "items": ["Oscilloscopes", "Multimeters"],
+        "purpose": "Prototyping"
+      },
+      "Fabrication": {
+        "items": ["AutoCAD", "SolidWorks"],
+        "purpose": "Physical design"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn electronics, circuit basics.",
+      "Design (6-12 Months): Use Altium, certify in FPGA.",
+      "Intermediate (1-2 Years): Design PCBs, test prototypes.",
+      "Advanced (2-3 Years): Optimize hardware, simulate designs.",
+      "Professional (3-5 Years): Lead hardware projects, innovate.",
+      "Senior (5+ Years): Architect hardware systems, mentor."
+    ],
+    "tips_for_advancement": [
+      "Build personal hardware.",
+      "Stay updated with chip trends.",
+      "Join IEEE Hardware groups.",
+      "Focus on miniaturization."
+    ]
+  },
+  "information-security-analyst": {
+    "title": "Information Security Analyst Career Roadmap",
+    "introduction": "Information Security Analysts protect organizations by identifying vulnerabilities and responding to security incidents.",
+    "key_skills": [
+      "Threat Analysis",
+      "SIEM Tools (Splunk)",
+      "Networking (TCP/IP)",
+      "Forensics",
+      "Compliance (GDPR)",
+      "Scripting (Python)",
+      "Risk Management"
+    ],
+    "educational_background": [
+      "Bachelor’s in Cybersecurity or IT",
+      "Certifications: CompTIA CySA+, CEH"
+    ],
+    "technologies_and_tools": {
+      "SIEM": {
+        "items": ["Splunk", "QRadar", "ArcSight"],
+        "purpose": "Threat detection"
+      },
+      "Languages": {
+        "items": ["Python", "Bash"],
+        "purpose": "Automation"
+      },
+      "Networking": {
+        "items": ["Wireshark", "Nmap"],
+        "purpose": "Traffic analysis"
+      },
+      "Forensics": {
+        "items": ["Autopsy", "FTK"],
+        "purpose": "Incident investigation"
+      },
+      "Compliance": {
+        "items": ["Nessus", "OpenVAS"],
+        "purpose": "Vulnerability scanning"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn networking, security fundamentals.",
+      "Monitoring (6-12 Months): Use Splunk, certify in CySA+.",
+      "Analysis (1-2 Years): Analyze threats, script alerts.",
+      "Intermediate (2-3 Years): Conduct forensics, improve compliance.",
+      "Professional (3-5 Years): Lead incident response, optimize security.",
+      "Senior (5+ Years): Design security policies, mentor analysts."
+    ],
+    "tips_for_advancement": [
+      "Stay updated with threat intel (e.g., MITRE ATT&CK).",
+      "Participate in CTFs.",
+      "Network at Infosec events.",
+      "Focus on zero-trust models."
+    ]
+  },
+  "interaction-designer": {
+    "title": "Interaction Designer Career Roadmap",
+    "introduction": "Interaction Designers focus on how users interact with products, designing seamless and engaging flows.",
+    "key_skills": [
+      "Prototyping",
+      "UX Principles",
+      "Design Tools (Figma)",
+      "Animation",
+      "User Testing",
+      "Collaboration",
+      "Microinteractions"
+    ],
+    "educational_background": [
+      "Bachelor’s in Design or HCI",
+      "Certifications: Interaction Design Foundation"
+    ],
+    "technologies_and_tools": {
+      "Design": {
+        "items": ["Figma", "Sketch"],
+        "purpose": "Interface creation"
+      },
+      "Prototyping": {
+        "items": ["Principle", "Framer"],
+        "purpose": "Interactive mockups"
+      },
+      "Animation": {
+        "items": ["After Effects", "Lottie"],
+        "purpose": "Motion design"
+      },
+      "Testing": {
+        "items": ["UsabilityHub", "Lookback"],
+        "purpose": "User feedback"
+      },
+      "Collaboration": {
+        "items": ["Zeplin", "Slack"],
+        "purpose": "Team handoff"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn UX, Figma basics.",
+      "Prototyping (6-12 Months): Build prototypes, certify.",
+      "Intermediate (1-2 Years): Add animations, test designs.",
+      "Advanced (2-3 Years): Focus on microinteractions, refine flows.",
+      "Professional (3-5 Years): Lead interaction design, collaborate.",
+      "Senior (5+ Years): Define interaction systems, mentor."
+    ],
+    "tips_for_advancement": [
+      "Build interactive portfolios.",
+      "Stay updated with UX trends.",
+      "Join IxDA community.",
+      "Learn AR interactions."
+    ]
+  },
+  "iot-engineer": {
+    "title": "IoT Engineer Career Roadmap",
+    "introduction": "IoT Engineers design and deploy interconnected devices, from smart homes to industrial sensors.",
+    "key_skills": [
+      "Programming (C, Python)",
+      "Networking (MQTT)",
+      "Hardware (Raspberry Pi)",
+      "Cloud Integration",
+      "Security (Encryption)",
+      "Protocols (Zigbee)",
+      "Data Processing"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS, EE, or IoT",
+      "Certifications: AWS IoT, Cisco IoT"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["C", "Python", "JavaScript"],
+        "purpose": "Device coding"
+      },
+      "Hardware": {
+        "items": ["Raspberry Pi", "Arduino"],
+        "purpose": "Prototyping"
+      },
+      "Protocols": {
+        "items": ["MQTT", "CoAP", "Zigbee"],
+        "purpose": "Device communication"
+      },
+      "Cloud": {
+        "items": ["AWS IoT", "Azure IoT Hub"],
+        "purpose": "Data management"
+      },
+      "Tools": {
+        "items": ["Wireshark", "PlatformIO"],
+        "purpose": "Debugging"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn C, networking basics.",
+      "Hardware (6-12 Months): Build with Raspberry Pi, certify.",
+      "Protocols (1-2 Years): Use MQTT, connect devices.",
+      "Intermediate (2-3 Years): Integrate with AWS IoT, secure data.",
+      "Professional (3-5 Years): Design IoT systems, optimize networks.",
+      "Senior (5+ Years): Lead IoT projects, innovate solutions."
+    ],
+    "tips_for_advancement": [
+      "Build IoT projects (e.g., smart lights).",
+      "Stay updated with 5G IoT.",
+      "Join IoT communities (e.g., Thingiverse).",
+      "Focus on edge computing."
+    ]
+  },
+  "it-manager": {
+    "title": "IT Manager Career Roadmap",
+    "introduction": "IT Managers oversee teams, budgets, and projects, ensuring technology supports organizational success, blending technical and leadership skills.",
+    "key_skills": [
+      "IT Fundamentals",
+      "Project Management",
+      "Strategic Planning",
+      "Budgeting",
+      "Leadership",
+      "Communication",
+      "Vendor Management"
+    ],
+    "educational_background": [
+      "Bachelor’s in IT or Business",
+      "MBA or PMP/ITIL certifications"
+    ],
+    "technologies_and_tools": {
+      "IT Management": {
+        "items": ["ServiceNow", "BMC Remedy"],
+        "purpose": "Service desk operations"
+      },
+      "Project Tools": {
+        "items": ["JIRA", "MS Project", "Asana"],
+        "purpose": "Project tracking"
+      },
+      "Analytics": {
+        "items": ["Tableau", "Power BI"],
+        "purpose": "Performance reporting"
+      },
+      "Collaboration": {
+        "items": ["Slack", "Microsoft Teams"],
+        "purpose": "Team communication"
+      }
+    },
+    "career_roadmap": [
+      "Technical Base (0-2 Years): Gain IT experience (e.g., support, dev).",
+      "Management Skills (2-4 Years): Learn PM basics, certify (PMP).",
+      "Supervisory Roles (4-6 Years): Lead small teams, manage projects.",
+      "IT Management (6-10 Years): Oversee IT ops, align with business goals.",
+      "Senior Roles (10+ Years): Pursue MBA, become CIO or CTO."
+    ],
+    "tips_for_advancement": [
+      "Build business acumen.",
+      "Network with executives.",
+      "Master negotiation with vendors.",
+      "Stay tech-savvy despite management focus."
+    ]
+  },
+  "it-project-manager": {
+    "title": "IT Project Manager Career Roadmap",
+    "introduction": "IT Project Managers oversee tech projects, coordinating teams and resources to meet goals.",
+    "key_skills": [
+      "Project Management (PMP)",
+      "Agile/Scrum",
+      "Risk Management",
+      "Budgeting",
+      "Communication",
+      "Technical Literacy",
+      "Stakeholder Management"
+    ],
+    "educational_background": [
+      "Bachelor’s in IT or Business",
+      "Certifications: PMP, Scrum Master"
+    ],
+    "technologies_and_tools": {
+      "PM Tools": {
+        "items": ["MS Project", "Jira", "Trello"],
+        "purpose": "Project tracking"
+      },
+      "Methodologies": {
+        "items": ["Agile", "Scrum", "Waterfall"],
+        "purpose": "Project frameworks"
+      },
+      "Collaboration": {
+        "items": ["Slack", "Microsoft Teams"],
+        "purpose": "Team communication"
+      },
+      "Reporting": {
+        "items": ["Tableau", "Excel"],
+        "purpose": "Progress reporting"
+      },
+      "Risk": {
+        "items": ["RiskWatch", "Primavera"],
+        "purpose": "Risk analysis"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn PM basics, Agile principles.",
+      "Certifications (6-12 Months): Earn PMP, manage small projects.",
+      "Intermediate (1-2 Years): Use Jira, lead IT upgrades.",
+      "Advanced (2-3 Years): Certify in Scrum, handle budgets.",
+      "Professional (3-5 Years): Lead large projects, mitigate risks.",
+      "Senior (5+ Years): Oversee portfolios, advise executives."
+    ],
+    "tips_for_advancement": [
+      "Master soft skills.",
+      "Network at PMI events.",
+      "Stay updated with PM tools.",
+      "Focus on delivery metrics."
+    ]
+  },
+  "machine-learning-researcher": {
+    "title": "Machine Learning Researcher Career Roadmap",
+    "introduction": "ML Researchers develop new ML models and techniques, contributing to scientific and industrial breakthroughs.",
+    "key_skills": [
+      "Advanced Math (Calculus, Probability)",
+      "Programming (Python, R)",
+      "ML Frameworks (TensorFlow)",
+      "Research Methodology",
+      "Data Analysis",
+      "Publication Skills",
+      "Experiment Design"
+    ],
+    "educational_background": [
+      "Master’s/PhD in CS, Math, or AI",
+      "Certifications: DeepLearning.AI Specialization"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Python", "R", "Julia"],
+        "purpose": "Research coding"
+      },
+      "Frameworks": {
+        "items": ["TensorFlow", "PyTorch", "JAX"],
+        "purpose": "Model development"
+      },
+      "Tools": {
+        "items": ["Jupyter", "MATLAB"],
+        "purpose": "Experimentation"
+      },
+      "Cloud": {
+        "items": ["AWS Sagemaker", "GCP AI Platform"],
+        "purpose": "Scalable training"
+      },
+      "Visualization": {
+        "items": ["Matplotlib", "Seaborn"],
+        "purpose": "Result analysis"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Python, linear algebra.",
+      "ML (6-12 Months): Study ML basics, use TensorFlow.",
+      "Research (1-2 Years): Experiment with models, certify.",
+      "Advanced (2-3 Years): Publish papers, specialize (e.g., RL).",
+      "Professional (3-5 Years): Lead research, collaborate globally.",
+      "Senior (5+ Years): Innovate algorithms, advise industry."
+    ],
+    "tips_for_advancement": [
+      "Publish on arXiv.",
+      "Attend NeurIPS or ICML.",
+      "Collaborate with academia.",
+      "Focus on ethical AI."
+    ]
+  },
+  "mobile-developer": {
+    "title": "Mobile Developer Career Roadmap",
+    "introduction": "Mobile Developers design and build applications for smartphones and tablets, focusing on performance, usability, and innovation.",
+    "key_skills": [
+      "Programming (Swift, Kotlin)",
+      "UI/UX Design",
+      "APIs (REST, GraphQL)",
+      "Debugging",
+      "Cross-Platform Tools (Flutter)",
+      "App Store Deployment",
+      "Version Control (Git)"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Software Engineering",
+      "Certifications: Google Android Developer, Apple iOS Developer"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Swift", "Kotlin", "Dart"],
+        "purpose": "App development"
+      },
+      "Frameworks": {
+        "items": ["UIKit", "Jetpack Compose", "Flutter"],
+        "purpose": "UI and app logic"
+      },
+      "IDEs": {
+        "items": ["Xcode", "Android Studio", "VS Code"],
+        "purpose": "Development environments"
+      },
+      "APIs": {
+        "items": ["REST", "GraphQL", "Firebase"],
+        "purpose": "Backend integration"
+      },
+      "Testing": {
+        "items": ["Espresso", "XCTest", "Appium"],
+        "purpose": "App quality assurance"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Swift or Kotlin, build simple apps.",
+      "UI/UX (6-12 Months): Design interfaces, use Xcode/Android Studio.",
+      "APIs (1-2 Years): Integrate REST APIs, deploy to App Store.",
+      "Cross-Platform (2-3 Years): Explore Flutter, certify in Android/iOS.",
+      "Professional (3-5 Years): Build complex apps, optimize performance.",
+      "Senior (5+ Years): Lead mobile teams, innovate app features."
+    ],
+    "tips_for_advancement": [
+      "Publish apps to stores.",
+      "Learn ARKit or Jetpack for advanced features.",
+      "Join mobile dev communities (e.g., Reddit).",
+      "Optimize for battery and speed."
+    ]
+  },
+  "motion-designer": {
+    "title": "Motion Designer Career Roadmap",
+    "introduction": "Motion Designers create animated content for videos, apps, and ads, blending design and animation.",
+    "key_skills": [
+      "Animation Principles",
+      "After Effects",
+      "Storyboarding",
+      "3D Animation",
+      "Video Editing",
+      "Sound Design",
+      "Creativity"
+    ],
+    "educational_background": [
+      "Bachelor’s in Design or Animation",
+      "Certifications: Adobe After Effects Certification"
+    ],
+    "technologies_and_tools": {
+      "Animation": {
+        "items": ["After Effects", "Cinema 4D"],
+        "purpose": "Motion graphics"
+      },
+      "Design": {
+        "items": ["Photoshop", "Illustrator"],
+        "purpose": "Asset creation"
+      },
+      "3D": {
+        "items": ["Blender", "Maya"],
+        "purpose": "3D animation"
+      },
+      "Editing": {
+        "items": ["Premiere Pro", "Final Cut"],
+        "purpose": "Video production"
+      },
+      "Sound": {
+        "items": ["Audition", "Audacity"],
+        "purpose": "Audio integration"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn After Effects, animation basics.",
+      "Tools (6-12 Months): Create motion graphics, certify in Adobe.",
+      "Intermediate (1-2 Years): Storyboard, add 3D elements.",
+      "Advanced (2-3 Years): Edit videos, refine animations.",
+      "Professional (3-5 Years): Lead motion projects, integrate sound.",
+      "Senior (5+ Years): Design campaigns, mentor animators."
+    ],
+    "tips_for_advancement": [
+      "Build a motion reel.",
+      "Stay updated with animation trends.",
+      "Join Motion Design Slack.",
+      "Learn VR motion design."
+    ]
+  },
+  "network-architect": {
+    "title": "Network Architect Career Roadmap",
+    "introduction": "Network Architects plan and optimize network systems, ensuring performance and scalability.",
+    "key_skills": [
+      "Network Design (LAN/WAN)",
+      "Protocols (BGP, OSPF)",
+      "Cloud Networking",
+      "Security",
+      "Hardware (Cisco)",
+      "Optimization",
+      "Leadership"
+    ],
+    "educational_background": [
+      "Bachelor’s in Networking or CS",
+      "Certifications: CCNP, CCIE"
+    ],
+    "technologies_and_tools": {
+      "Devices": {
+        "items": ["Cisco", "Juniper", "Arista"],
+        "purpose": "Network hardware"
+      },
+      "Protocols": {
+        "items": ["BGP", "OSPF", "MPLS"],
+        "purpose": "Routing"
+      },
+      "Tools": {
+        "items": ["GNS3", "Packet Tracer"],
+        "purpose": "Simulation"
+      },
+      "Cloud": {
+        "items": ["AWS VPC", "Azure VNet"],
+        "purpose": "Cloud networking"
+      },
+      "Monitoring": {
+        "items": ["SolarWinds", "Wireshark"],
+        "purpose": "Performance analysis"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn TCP/IP, subnetting.",
+      "Certifications (6-12 Months): Earn CCNP, design LANs.",
+      "Intermediate (1-2 Years): Optimize WANs, use GNS3.",
+      "Advanced (2-3 Years): Certify in CCIE, secure networks.",
+      "Professional (3-5 Years): Lead network designs, scale clouds.",
+      "Senior (5+ Years): Innovate architectures, advise IT."
+    ],
+    "tips_for_advancement": [
+      "Master SDN (e.g., Cisco ACI).",
+      "Attend Cisco Live.",
+      "Focus on network automation.",
+      "Build lab environments."
+    ]
+  },
+  "network-engineer": {
+    "title": "Network Engineer Career Roadmap",
+    "introduction": "Network Engineers design, implement, and maintain computer networks, from local LANs to global cloud infrastructures.",
+    "key_skills": [
+      "Networking Protocols (TCP/IP, BGP)",
+      "Hardware (routers, switches)",
+      "Troubleshooting",
+      "Network Security",
+      "Cloud Networking",
+      "Certifications (CCNA, CCNP)"
+    ],
+    "educational_background": [
+      "Bachelor’s in IT or Networking",
+      "Certifications: Cisco CCNA, CompTIA Network+"
+    ],
+    "technologies_and_tools": {
+      "Devices": {
+        "items": ["Cisco Routers", "Juniper Switches"],
+        "purpose": "Network infrastructure"
+      },
+      "Protocols": {
+        "items": ["TCP/IP", "OSPF", "BGP", "VLANs"],
+        "purpose": "Network communication"
+      },
+      "Monitoring": {
+        "items": ["Wireshark", "SolarWinds", "Nagios"],
+        "purpose": "Performance analysis"
+      },
+      "Cloud": {
+        "items": ["AWS VPC", "Azure VNet"],
+        "purpose": "Cloud network management"
+      },
+      "Simulation": {
+        "items": ["Cisco Packet Tracer", "GNS3"],
+        "purpose": "Network design/testing"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn TCP/IP, subnetting.",
+      "Certifications (6-12 Months): Earn CCNA, practice with Packet Tracer.",
+      "Hands-On (1-2 Years): Work as network technician, troubleshoot issues.",
+      "Intermediate (2-3 Years): Study CCNP, manage enterprise networks.",
+      "Advanced (3-5 Years): Specialize in cloud or security, lead projects.",
+      "Expert (5+ Years): Become Network Architect or IT Director."
+    ],
+    "tips_for_advancement": [
+      "Build home labs for practice.",
+      "Stay updated with SDN trends.",
+      "Develop scripting skills (e.g., Python).",
+      "Network at Cisco Live events."
+    ]
+  },
+  "nlp-engineer": {
+    "title": "NLP Engineer Career Roadmap",
+    "introduction": "NLP Engineers create chatbots, translation tools, and sentiment analyzers using natural language processing.",
+    "key_skills": [
+      "Programming (Python)",
+      "NLP Libraries (NLTK)",
+      "Deep Learning (Transformers)",
+      "Linguistics Basics",
+      "Text Preprocessing",
+      "Model Fine-Tuning",
+      "Deployment"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS, Linguistics, or AI",
+      "Certifications: Hugging Face NLP, Coursera NLP"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Python", "R"],
+        "purpose": "NLP coding"
+      },
+      "Libraries": {
+        "items": ["NLTK", "spaCy", "Hugging Face Transformers"],
+        "purpose": "Text processing"
+      },
+      "Frameworks": {
+        "items": ["TensorFlow", "PyTorch"],
+        "purpose": "Model training"
+      },
+      "Tools": {
+        "items": ["Jupyter", "Gensim"],
+        "purpose": "Experimentation"
+      },
+      "Cloud": {
+        "items": ["AWS Lex", "GCP Natural Language"],
+        "purpose": "Scalable NLP"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Python, linguistics basics.",
+      "NLP Intro (6-12 Months): Use NLTK, certify in NLP.",
+      "Deep Learning (1-2 Years): Train Transformers, build chatbots.",
+      "Intermediate (2-3 Years): Fine-tune models, deploy APIs.",
+      "Professional (3-5 Years): Lead NLP projects, optimize accuracy.",
+      "Senior (5+ Years): Innovate NLP solutions, advise AI teams."
+    ],
+    "tips_for_advancement": [
+      "Build NLP demos (e.g., sentiment tools).",
+      "Read ACL papers.",
+      "Join NLP Slack groups.",
+      "Focus on multilingual models."
+    ]
+  },
+  "penetration-tester": {
+    "title": "Penetration Tester Career Roadmap",
+    "introduction": "Penetration Testers simulate cyberattacks to uncover weaknesses in systems, networks, and applications.",
+    "key_skills": [
+      "Ethical Hacking",
+      "Penetration Tools (Metasploit)",
+      "Networking",
+      "Scripting (Python)",
+      "Web Security (OWASP)",
+      "Reporting",
+      "Social Engineering"
+    ],
+    "educational_background": [
+      "Bachelor’s in Cybersecurity or CS",
+      "Certifications: OSCP, CEH"
+    ],
+    "technologies_and_tools": {
+      "Penetration": {
+        "items": ["Metasploit", "Burp Suite", "Kali Linux"],
+        "purpose": "Exploitation"
+      },
+      "Languages": {
+        "items": ["Python", "Ruby"],
+        "purpose": "Custom exploits"
+      },
+      "Networking": {
+        "items": ["Nmap", "Wireshark"],
+        "purpose": "Reconnaissance"
+      },
+      "Web": {
+        "items": ["OWASP ZAP", "SQLmap"],
+        "purpose": "Web app testing"
+      },
+      "Reporting": {
+        "items": ["Nessus", "OpenVAS"],
+        "purpose": "Vulnerability reports"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn networking, hacking basics.",
+      "Tools (6-12 Months): Master Metasploit, certify in CEH.",
+      "Testing (1-2 Years): Conduct pen tests, use Burp Suite.",
+      "Intermediate (2-3 Years): Earn OSCP, test web apps.",
+      "Professional (3-5 Years): Lead pen tests, report findings.",
+      "Senior (5+ Years): Design test strategies, train testers."
+    ],
+    "tips_for_advancement": [
+      "Join Bug Bounty programs.",
+      "Stay updated with exploits (e.g., Exploit-DB).",
+      "Attend DEF CON.",
+      "Specialize in cloud pen testing."
+    ]
+  },
+  "performance-engineer": {
+    "title": "Performance Engineer Career Roadmap",
+    "introduction": "Performance Engineers analyze and enhance system performance, focusing on speed and scalability.",
+    "key_skills": [
+      "Performance Testing",
+      "Programming (Java)",
+      "Monitoring (New Relic)",
+      "Profiling",
+      "Optimization",
+      "Cloud (GCP)",
+      "Analytics"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Engineering",
+      "Certifications: JMeter Certified, AWS Performance"
+    ],
+    "technologies_and_tools": {
+      "Testing": {
+        "items": ["JMeter", "LoadRunner"],
+        "purpose": "Load testing"
+      },
+      "Monitoring": {
+        "items": ["New Relic", "Dynatrace"],
+        "purpose": "Performance tracking"
+      },
+      "Languages": {
+        "items": ["Java", "Python"],
+        "purpose": "Scripting"
+      },
+      "Profiling": {
+        "items": ["YourKit", "JProfiler"],
+        "purpose": "Bottleneck analysis"
+      },
+      "Cloud": {
+        "items": ["GCP", "AWS Auto Scaling"],
+        "purpose": "Scalability"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn performance basics, Java.",
+      "Tools (6-12 Months): Use JMeter, certify in New Relic.",
+      "Intermediate (1-2 Years): Profile apps, monitor systems.",
+      "Advanced (2-3 Years): Optimize cloud apps, scale performance.",
+      "Professional (3-5 Years): Lead performance tuning, advise teams"
+    ],
+    "tips_for_advancement": [
+      "Master load testing tools.",
+      "Learn cloud performance patterns.",
+      "Focus on microservices optimization.",
+      "Network at performance events."
+    ]
+  },
+  "product-manager": {
+    "title": "Product Manager Career Roadmap",
+    "introduction": "Product Managers oversee product lifecycles, from ideation to launch, ensuring alignment with business objectives.",
+    "key_skills": [
+      "Product Strategy",
+      "User Research",
+      "Project Management",
+      "Technical Literacy",
+      "Data Analysis",
+      "Stakeholder Communication",
+      "UX Basics"
+    ],
+    "educational_background": [
+      "Bachelor’s in Business or Engineering",
+      "MBA or Certified Product Manager (CPM)"
+    ],
+    "technologies_and_tools": {
+      "PM Tools": {
+        "items": ["Jira", "Trello", "Monday.com"],
+        "purpose": "Project tracking"
+      },
+      "Analytics": {
+        "items": ["Google Analytics", "Mixpanel"],
+        "purpose": "User insights"
+      },
+      "Research": {
+        "items": ["SurveyMonkey", "Hotjar"],
+        "purpose": "Customer feedback"
+      },
+      "Prototyping": {
+        "items": ["Figma", "Balsamiq"],
+        "purpose": "Concept validation"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-2 Years): Learn product dev basics, analyze markets.",
+      "Entry Roles (2-4 Years): Work as coordinator or analyst.",
+      "PM Skills (4-6 Years): Certify (PMP), manage small products.",
+      "Leadership (6-10 Years): Lead cross-functional teams.",
+      "Senior (10+ Years): Strategize for multiple products, pursue MBA."
+    ],
+    "tips_for_advancement": [
+      "Focus on user pain points.",
+      "Build tech fluency.",
+      "Network with PMs at conferences.",
+      "Use data-driven decisions."
+    ]
+  },
+  "qa-engineer": {
+    "title": "QA Engineer Career Roadmap",
+    "introduction": "QA Engineers validate software functionality, performance, and reliability through manual and automated testing.",
+    "key_skills": [
+      "Test Planning",
+      "Manual Testing",
+      "Automation (Selenium)",
+      "Bug Tracking",
+      "Programming (Java, Python)",
+      "Agile Testing",
+      "Performance Testing"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Software Engineering",
+      "Certifications: ISTQB Foundation, Selenium WebDriver"
+    ],
+    "technologies_and_tools": {
+      "Automation": {
+        "items": ["Selenium", "Cypress", "Appium"],
+        "purpose": "Automated testing"
+      },
+      "Languages": {
+        "items": ["Java", "Python", "JavaScript"],
+        "purpose": "Script writing"
+      },
+      "Bug Tracking": {
+        "items": ["JIRA", "Bugzilla"],
+        "purpose": "Issue management"
+      },
+      "Performance": {
+        "items": ["JMeter", "LoadRunner"],
+        "purpose": "Load testing"
+      },
+      "Frameworks": {
+        "items": ["TestNG", "pytest"],
+        "purpose": "Test organization"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn testing concepts, manual testing.",
+      "Automation (6-12 Months): Master Selenium, certify in ISTQB.",
+      "Intermediate (1-2 Years): Write test scripts, use JIRA.",
+      "Specialization (2-3 Years): Focus on performance or mobile testing.",
+      "Professional (3-5 Years): Lead QA efforts, automate suites.",
+      "Senior (5+ Years): Design QA strategies, mentor testers."
+    ],
+    "tips_for_advancement": [
+      "Build a test portfolio.",
+      "Learn CI/CD integration.",
+      "Attend QA meetups.",
+      "Focus on usability testing."
+    ]
+  },
+  "quantum-computing-researcher": {
+    "title": "Quantum Computing Researcher Career Roadmap",
+    "introduction": "Quantum Computing Researchers advance quantum algorithms and hardware for revolutionary computing.",
+    "key_skills": [
+      "Quantum Physics",
+      "Programming (Qiskit)",
+      "Math (Linear Algebra)",
+      "Research",
+      "Simulation",
+      "Collaboration",
+      "Experimentation"
+    ],
+    "educational_background": [
+      "Master’s/PhD in Physics or CS",
+      "Certifications: IBM Quantum, Coursera Quantum"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Python", "C++"],
+        "purpose": "Quantum coding"
+      },
+      "Frameworks": {
+        "items": ["Qiskit", "Cirq", "PennyLane"],
+        "purpose": "Quantum simulation"
+      },
+      "Simulation": {
+        "items": ["IBM Q", "Google Quantum"],
+        "purpose": "Experimentation"
+      },
+      "Math": {
+        "items": ["MATLAB", "NumPy"],
+        "purpose": "Calculations"
+      },
+      "Cloud": {
+        "items": ["AWS Braket", "Azure Quantum"],
+        "purpose": "Quantum access"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn quantum basics, Python.",
+      "Tools (6-12 Months): Use Qiskit, certify in IBM Quantum.",
+      "Intermediate (1-2 Years): Simulate qubits, publish papers.",
+      "Advanced (2-3 Years): Experiment with hardware, specialize.",
+      "Professional (3-5 Years): Lead research, collaborate globally.",
+      "Senior (5+ Years): Innovate quantum tech, advise industry."
+    ],
+    "tips_for_advancement": [
+      "Publish on arXiv.",
+      "Attend QIP conferences.",
+      "Join quantum communities.",
+      "Focus on error correction."
+    ]
+  },
+  "robotics-engineer": {
+    "title": "Robotics Engineer Career Roadmap",
+    "introduction": "Robotics Engineers combine hardware and software to create robots for industries like manufacturing, healthcare, and exploration.",
+    "key_skills": [
+      "Programming (C++, Python)",
+      "Robotics Frameworks (ROS)",
+      "Electronics (sensors, actuators)",
+      "Control Systems",
+      "Machine Learning",
+      "Mechanical Design",
+      "Simulation"
+    ],
+    "educational_background": [
+      "Bachelor’s in Robotics, ME, or CS",
+      "Certifications: ROS Industrial, Coursera Robotics"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["C++", "Python", "MATLAB"],
+        "purpose": "Robot control"
+      },
+      "Frameworks": {
+        "items": ["ROS", "Gazebo", "MoveIt"],
+        "purpose": "Robotics development"
+      },
+      "Hardware": {
+        "items": ["Arduino", "Raspberry Pi", "LIDAR"],
+        "purpose": "Prototyping"
+      },
+      "Simulation": {
+        "items": ["Webots", "CoppeliaSim"],
+        "purpose": "Testing environments"
+      },
+      "ML": {
+        "items": ["TensorFlow", "OpenCV"],
+        "purpose": "Perception and autonomy"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn C++, electronics basics.",
+      "ROS (6-12 Months): Use ROS, simulate with Gazebo.",
+      "Hardware (1-2 Years): Build robots with Arduino, certify.",
+      "Control (2-3 Years): Master control systems, add ML.",
+      "Professional (3-5 Years): Design robots, optimize autonomy.",
+      "Senior (5+ Years): Lead robotics projects, innovate designs."
+    ],
+    "tips_for_advancement": [
+      "Build personal robots.",
+      "Join FIRST Robotics or ROS community.",
+      "Stay updated with AI in robotics.",
+      "Focus on safety standards."
+    ]
+  },
+  "scrum-master": {
+    "title": "Scrum Master Career Roadmap",
+    "introduction": "Scrum Masters coach Agile teams, removing obstacles and ensuring efficient delivery.",
+    "key_skills": [
+      "Scrum Framework",
+      "Facilitation",
+      "Coaching",
+      "Conflict Resolution",
+      "Agile Tools (Jira)",
+      "Team Dynamics",
+      "Continuous Improvement"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Business",
+      "Certifications: PSM I, CSM"
+    ],
+    "technologies_and_tools": {
+      "Agile Tools": {
+        "items": ["Jira", "Confluence", "Trello"],
+        "purpose": "Sprint tracking"
+      },
+      "Collaboration": {
+        "items": ["Slack", "Zoom"],
+        "purpose": "Team communication"
+      },
+      "Planning": {
+        "items": ["Miro", "Sprintly"],
+        "purpose": "Sprint planning"
+      },
+      "Metrics": {
+        "items": ["Velocity Charts", "Burndown Charts"],
+        "purpose": "Progress tracking"
+      },
+      "Frameworks": {
+        "items": ["SAFe", "Kanban"],
+        "purpose": "Scaling Agile"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Scrum, Agile basics.",
+      "Certifications (6-12 Months): Earn PSM I, join Agile teams.",
+      "Facilitation (1-2 Years): Run sprints, use Jira.",
+      "Intermediate (2-3 Years): Certify in CSM, coach teams.",
+      "Professional (3-5 Years): Lead multiple teams, improve processes.",
+      "Senior (5+ Years): Scale Scrum, train Scrum Masters."
+    ],
+    "tips_for_advancement": [
+      "Master servant leadership.",
+      "Attend Agile conferences.",
+      "Learn SAFe for enterprises.",
+      "Focus on team morale."
+    ]
+  },
+  "security-architect": {
+    "title": "Security Architect Career Roadmap",
+    "introduction": "Security Architects create blueprints for secure systems, balancing functionality with robust protection.",
+    "key_skills": [
+      "Security Design",
+      "Risk Assessment",
+      "Compliance (ISO 27001)",
+      "Cloud Security",
+      "Cryptography",
+      "Architecture Frameworks",
+      "Leadership"
+    ],
+    "educational_background": [
+      "Bachelor’s in Cybersecurity or IT",
+      "Certifications: CISSP, SABSA"
+    ],
+    "technologies_and_tools": {
+      "Security": {
+        "items": ["Firewalls", "IDS/IPS"],
+        "purpose": "Threat prevention"
+      },
+      "Cloud": {
+        "items": ["AWS Shield", "Azure Security Center"],
+        "purpose": "Cloud protection"
+      },
+      "Tools": {
+        "items": ["Nessus", "OpenVAS"],
+        "purpose": "Vulnerability management"
+      },
+      "Frameworks": {
+        "items": ["TOGAF", "SABSA"],
+        "purpose": "Architecture design"
+      },
+      "Encryption": {
+        "items": ["OpenSSL", "GPG"],
+        "purpose": "Data security"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn security basics, networking.",
+      "Certifications (6-12 Months): Earn CISSP, study frameworks.",
+      "Design (1-2 Years): Secure networks, assess risks.",
+      "Intermediate (2-3 Years): Design cloud security, certify in SABSA.",
+      "Professional (3-5 Years): Lead architecture projects, ensure compliance.",
+      "Senior (5+ Years): Innovate secure designs, advise executives."
+    ],
+    "tips_for_advancement": [
+      "Master enterprise security.",
+      "Stay updated with compliance laws.",
+      "Network at security summits.",
+      "Focus on zero-trust architecture."
+    ]
+  },
+  "seo-specialist": {
+    "title": "SEO Specialist Career Roadmap",
+    "introduction": "SEO Specialists enhance web rankings, driving traffic through strategic optimization and analysis.",
+    "key_skills": [
+      "Keyword Research",
+      "On-Page SEO",
+      "Link Building",
+      "Analytics (Google)",
+      "Content Optimization",
+      "Technical SEO",
+      "Communication"
+    ],
+    "educational_background": [
+      "Bachelor’s in Marketing or Communications",
+      "Certifications: Google SEO Fundamentals, Moz SEO"
+    ],
+    "technologies_and_tools": {
+      "Research": {
+        "items": ["Google Keyword Planner", "SEMrush"],
+        "purpose": "Keyword discovery"
+      },
+      "Analytics": {
+        "items": ["Google Analytics", "Search Console"],
+        "purpose": "Traffic tracking"
+      },
+      "SEO Tools": {
+        "items": ["Ahrefs", "Moz", "Yoast"],
+        "purpose": "Optimization"
+      },
+      "Crawling": {
+        "items": ["Screaming Frog", "Sitebulb"],
+        "purpose": "Site auditing"
+      },
+      "CMS": {
+        "items": ["WordPress", "Shopify"],
+        "purpose": "Content management"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn SEO basics, keyword research.",
+      "Tools (6-12 Months): Use Google Analytics, certify in SEO.",
+      "Intermediate (1-2 Years): Optimize sites, build links.",
+      "Advanced (2-3 Years): Master technical SEO, analyze traffic.",
+      "Professional (3-5 Years): Lead SEO campaigns, improve rankings.",
+      "Senior (5+ Years): Strategize SEO, mentor specialists."
+    ],
+    "tips_for_advancement": [
+      "Stay updated with Google updates.",
+      "Experiment with A/B testing.",
+      "Network at SEO conferences.",
+      "Focus on voice search."
+    ]
+  },
+  "site-reliability-engineer": {
+    "title": "Site Reliability Engineer Career Roadmap",
+    "introduction": "SREs maintain system reliability and performance, applying software solutions to operational challenges.",
+    "key_skills": [
+      "Programming (Go, Python)",
+      "Monitoring (Prometheus)",
+      "Automation (Ansible)",
+      "Cloud (GCP)",
+      "Incident Response",
+      "Scalability",
+      "Reliability Engineering"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Systems Engineering",
+      "Certifications: Google SRE Professional"
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Go", "Python", "Bash"],
+        "purpose": "Automation coding"
+      },
+      "Monitoring": {
+        "items": ["Prometheus", "Grafana", "Datadog"],
+        "purpose": "System health"
+      },
+      "Automation": {
+        "items": ["Ansible", "Puppet", "Terraform"],
+        "purpose": "Infrastructure management"
+      },
+      "Cloud": {
+        "items": ["GCP", "AWS", "Azure"],
+        "purpose": "Scalable hosting"
+      },
+      "CI/CD": {
+        "items": ["Jenkins", "GitLab CI"],
+        "purpose": "Deployment pipelines"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Linux, Python, monitoring basics.",
+      "Automation (6-12 Months): Use Ansible, certify in GCP.",
+      "Monitoring (1-2 Years): Set up Prometheus, handle incidents.",
+      "Intermediate (2-3 Years): Scale systems, optimize uptime.",
+      "Professional (3-5 Years): Lead SRE practices, reduce outages.",
+      "Senior (5+ Years): Architect reliable systems, teach SRE."
+    ],
+    "tips_for_advancement": [
+      "Master SLAs/SLOs.",
+      "Contribute to SRE books (e.g., Google SRE).",
+      "Attend SREcon.",
+      "Focus on chaos engineering."
+    ]
+  },
+  "software-developer": {
+    "title": "Software Developer Career Roadmap",
+    "introduction": "Software Developers are the backbone of the digital age, transforming ideas into functional applications. Whether you specialize in web, mobile, desktop, or embedded systems, you’ll solve real-world problems with code, creativity, and collaboration. This career offers boundless opportunities for growth, specialization, and impact.",
+    "key_skills": [
+      "Programming Languages: Mastery of Java, Python, C++, JavaScript, or emerging languages like Rust.",
+      "Software Design: Knowledge of design patterns (e.g., MVC, Singleton) and architecture (e.g., Microservices).",
+      "Algorithms & Data Structures: Efficient problem-solving with arrays, trees, graphs, and sorting techniques.",
+      "Version Control: Proficiency with Git for team collaboration and code management.",
+      "Agile Methodologies: Experience with Scrum or Kanban for iterative development.",
+      "Debugging & Testing: Skills in unit testing, integration testing, and debugging tools.",
+      "Problem-Solving: Analytical thinking to tackle complex challenges.",
+      "Soft Skills: Communication, teamwork, and adaptability."
+    ],
+    "educational_background": [
+      "Formal Education: Bachelor’s degree in Computer Science, Software Engineering, or related fields.",
+      "Alternative Paths: Self-taught via online platforms (e.g., Codecademy, freeCodeCamp), coding bootcamps (e.g., General Assembly), or associate degrees.",
+      "Certifications: Oracle Certified Professional (Java), Microsoft Certified: Azure Developer, AWS Certified Developer."
+    ],
+    "technologies_and_tools": {
+      "Languages": {
+        "items": ["Java", "Python", "C++", "JavaScript", "Rust"],
+        "purpose": "Core coding languages"
+      },
+      "Frameworks": {
+        "items": ["React", "Spring Boot", "Django", "Angular", ".NET"],
+        "purpose": "Rapid development frameworks"
+      },
+      "Databases": {
+        "items": ["MySQL", "PostgreSQL", "MongoDB", "SQLite", "Redis"],
+        "purpose": "Data storage and retrieval"
+      },
+      "Version Control": {
+        "items": ["Git", "GitHub", "GitLab", "Bitbucket"],
+        "purpose": "Code collaboration and tracking"
+      },
+      "IDEs": {
+        "items": ["VS Code", "IntelliJ IDEA", "Eclipse", "PyCharm"],
+        "purpose": "Coding environments"
+      },
+      "Cloud Platforms": {
+        "items": ["AWS", "Azure", "Google Cloud Platform (GCP)"],
+        "purpose": "Deployment and scalability"
+      },
+      "Testing Tools": {
+        "items": ["JUnit", "Selenium", "pytest", "Postman"],
+        "purpose": "Ensuring code quality"
+      }
+    },
+    "career_roadmap": [
+      "Foundation (0-6 Months): Learn a beginner-friendly language (e.g., Python or JavaScript). Understand basic syntax, loops, and conditionals via tutorials (e.g., W3Schools). Practice with simple projects like a calculator or to-do list.",
+      "Core Skills (6-12 Months): Master data structures (arrays, linked lists, hash tables) and algorithms (sorting, searching). Solve coding challenges on LeetCode, HackerRank, or Codewars. Explore Git and GitHub for version control; commit small projects.",
+      "Intermediate Development (1-2 Years): Dive into a framework (e.g., React for front-end, Django for back-end). Build portfolio projects: a personal blog, e-commerce site, or mobile app. Learn relational databases (e.g., MySQL) and basic SQL queries.",
+      "Collaboration & Specialization (2-3 Years): Contribute to open-source projects on GitHub to gain real-world experience. Choose a specialization: web, mobile (e.g., Swift, Kotlin), or systems programming. Study software design patterns and architecture principles.",
+      "Professional Growth (3-5 Years): Pursue certifications (e.g., AWS Certified Developer) to boost credentials. Secure an internship or junior developer role; focus on teamwork and deadlines. Learn advanced topics like cloud deployment, CI/CD pipelines (e.g., Jenkins), and testing.",
+      "Senior Level (5+ Years): Lead projects, mentor juniors, and refine architectural skills. Explore emerging tech (e.g., AI integration, blockchain basics). Transition to roles like Software Architect or Tech Lead if desired."
+    ],
+    "tips_for_advancement": [
+      "Stay Curious: Follow blogs (e.g., DEV.to, Medium) and podcasts (e.g., Syntax) for trends.",
+      "Expand Skills: Learn new languages (e.g., Go, Rust) or tools (e.g., Docker).",
+      "Network: Attend hackathons, tech meetups, or conferences (e.g., PyCon).",
+      "Showcase Work: Maintain a GitHub portfolio and personal website.",
+      "Mentorship: Seek guidance from senior developers; offer help to beginners."
+    ]
+  },
+  "solutions-architect": {
+    "title": "Solutions Architect Career Roadmap",
+    "introduction": "Solutions Architects design comprehensive IT solutions, aligning technology with organizational goals.",
+    "key_skills": [
+      "Systems Design",
+      "Requirement Analysis",
+      "Cloud (AWS)",
+      "Integration",
+      "Communication",
+      "Project Management",
+      "Technical Leadership"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or Engineering",
+      "Certifications: TOGAF, AWS Solutions Architect"
+    ],
+    "technologies_and_tools": {
+      "Cloud": {
+        "items": ["AWS", "Azure", "GCP"],
+        "purpose": "Solution hosting"
+      },
+      "Design": {
+        "items": ["Visio", "Lucidchart"],
+        "purpose": "Architecture diagrams"
+      },
+      "Integration": {
+        "items": ["MuleSoft", "Apache Camel"],
+        "purpose": "System connectivity"
+      },
+      "Languages": {
+        "items": ["Python", "Java"],
+        "purpose": "Prototyping"
+      },
+      "Frameworks": {
+        "items": ["TOGAF", "Zachman"],
+        "purpose": "Structured design"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn systems basics, cloud fundamentals.",
+      "Certifications (6-12 Months): Earn TOGAF, design small solutions.",
+      "Integration (1-2 Years): Use MuleSoft, align with business needs.",
+      "Intermediate (2-3 Years): Certify in AWS, lead integrations.",
+      "Professional (3-5 Years): Architect end-to-end solutions, advise.",
+      "Senior (5+ Years): Innovate solutions, mentor architects."
+    ],
+    "tips_for_advancement": [
+      "Understand business domains.",
+      "Network with enterprise architects.",
+      "Stay updated with integration trends.",
+      "Focus on scalability."
+    ]
+  },
+  "systems-administrator": {
+    "title": "Systems Administrator Career Roadmap",
+    "introduction": "Systems Administrators maintain IT infrastructure, ensuring servers, networks, and systems are reliable, secure, and efficient.",
+    "key_skills": [
+      "Server Management (Linux, Windows)",
+      "Networking (TCP/IP)",
+      "Scripting (Bash, PowerShell)",
+      "Backup & Recovery",
+      "Security Hardening",
+      "Monitoring",
+      "Troubleshooting"
+    ],
+    "educational_background": [
+      "Bachelor’s in IT, Computer Science, or related",
+      "Certifications: CompTIA Server+, Microsoft MCSA"
+    ],
+    "technologies_and_tools": {
+      "OS": {
+        "items": ["Linux (Ubuntu, CentOS)", "Windows Server"],
+        "purpose": "Server administration"
+      },
+      "Networking": {
+        "items": ["TCP/IP", "DNS", "DHCP"],
+        "purpose": "Connectivity management"
+      },
+      "Scripting": {
+        "items": ["Bash", "PowerShell", "Python"],
+        "purpose": "Automation"
+      },
+      "Monitoring": {
+        "items": ["Nagios", "Zabbix", "SolarWinds"],
+        "purpose": "System health tracking"
+      },
+      "Backup": {
+        "items": ["Veeam", "rsync"],
+        "purpose": "Data protection"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Linux/Windows basics, networking fundamentals.",
+      "Certifications (6-12 Months): Earn CompTIA Server+, manage test servers.",
+      "Hands-On (1-2 Years): Administer servers, script basic tasks.",
+      "Intermediate (2-3 Years): Implement backups, monitor systems.",
+      "Professional (3-5 Years): Secure systems, lead upgrades.",
+      "Senior (5+ Years): Design infrastructure, mentor admins."
+    ],
+    "tips_for_advancement": [
+      "Automate with scripts.",
+      "Stay updated with OS patches.",
+      "Join sysadmin forums (e.g., Reddit).",
+      "Focus on disaster recovery."
+    ]
+  },
+  "systems-analyst": {
+    "title": "Systems Analyst Career Roadmap",
+    "introduction": "Systems Analysts evaluate systems, gather requirements, and recommend solutions to enhance efficiency.",
+    "key_skills": [
+      "Requirement Gathering",
+      "Systems Modeling (UML)",
+      "SQL",
+      "Problem-Solving",
+      "Communication",
+      "Process Improvement",
+      "Technical Documentation"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS, IT, or Business",
+      "Certifications: IIBA CBAP"
+    ],
+    "technologies_and_tools": {
+      "Modeling": {
+        "items": ["UML", "Visio", "Lucidchart"],
+        "purpose": "System design"
+      },
+      "Databases": {
+        "items": ["SQL", "Access"],
+        "purpose": "Data analysis"
+      },
+      "Tools": {
+        "items": ["JIRA", "Confluence"],
+        "purpose": "Requirement tracking"
+      },
+      "Prototyping": {
+        "items": ["Balsamiq", "Axure"],
+        "purpose": "Mockups"
+      },
+      "Analytics": {
+        "items": ["Excel", "Tableau"],
+        "purpose": "Data insights"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn SQL, business analysis basics.",
+      "Modeling (6-12 Months): Use UML, certify in CBAP.",
+      "Intermediate (1-2 Years): Gather requirements, prototype.",
+      "Advanced (2-3 Years): Analyze systems, recommend upgrades.",
+      "Professional (3-5 Years): Lead analysis, improve workflows.",
+      "Senior (5+ Years): Strategize system enhancements, mentor."
+    ],
+    "tips_for_advancement": [
+      "Master stakeholder interviews.",
+      "Stay updated with ERP trends.",
+      "Join IIBA chapters.",
+      "Focus on user needs."
+    ]
+  },
+  "systems-engineer": {
+    "title": "Systems Engineer Career Roadmap",
+    "introduction": "Systems Engineers design and maintain complex systems, blending hardware, software, and networks.",
+    "key_skills": [
+      "Systems Design",
+      "Networking",
+      "Programming (Python)",
+      "Cloud (AWS)",
+      "Troubleshooting",
+      "Automation",
+      "Documentation"
+    ],
+    "educational_background": [
+      "Bachelor’s in Systems Engineering or CS",
+      "Certifications: CompTIA Systems+, AWS SysOps"
+    ],
+    "technologies_and_tools": {
+      "OS": {
+        "items": ["Linux", "Windows Server"],
+        "purpose": "System management"
+      },
+      "Cloud": {
+        "items": ["AWS", "Azure"],
+        "purpose": "Infrastructure"
+      },
+      "Automation": {
+        "items": ["Ansible", "Puppet"],
+        "purpose": "Configuration"
+      },
+      "Networking": {
+        "items": ["TCP/IP", "Wireshark"],
+        "purpose": "Connectivity"
+      },
+      "Monitoring": {
+        "items": ["Nagios", "Prometheus"],
+        "purpose": "System health"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn Linux, networking basics.",
+      "Certifications (6-12 Months): Earn CompTIA Systems+, manage servers.",
+      "Intermediate (1-2 Years): Automate with Ansible, troubleshoot.",
+      "Advanced (2-3 Years): Certify in AWS, design systems.",
+      "Professional (3-5 Years): Lead integrations, optimize uptime.",
+      "Senior (5+ Years): Architect systems, advise IT strategy."
+    ],
+    "tips_for_advancement": [
+      "Build home labs.",
+      "Stay updated with cloud trends.",
+      "Network at systems conferences.",
+      "Focus on resilience."
+    ]
+  },
+  "technical-support-engineer": {
+    "title": "Technical Support Engineer Career Roadmap",
+    "introduction": "Technical Support Engineers troubleshoot hardware/software issues, ensuring smooth operations and customer satisfaction.",
+    "key_skills": [
+      "OS Knowledge (Windows, Linux)",
+      "Troubleshooting",
+      "Customer Service",
+      "Ticketing Systems",
+      "Documentation",
+      "Hardware Basics"
+    ],
+    "educational_background": [
+      "Bachelor’s in IT or related",
+      "Certifications: CompTIA A+, ITIL"
+    ],
+    "technologies_and_tools": {
+      "OS": {
+        "items": ["Windows", "Linux", "macOS"],
+        "purpose": "System support"
+      },
+      "Help Desk": {
+        "items": ["Zendesk", "ServiceNow", "Freshdesk"],
+        "purpose": "Issue tracking"
+      },
+      "Remote": {
+        "items": ["TeamViewer", "RDP"],
+        "purpose": "User assistance"
+      },
+      "Diagnostics": {
+        "items": ["Event Viewer", "Wireshark"],
+        "purpose": "Problem identification"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn OS, hardware basics.",
+      "Certifications (6-12 Months): Earn CompTIA A+.",
+      "Support Skills (1-2 Years): Work help desk, improve soft skills.",
+      "Specialization (2-3 Years): Focus on networks or apps.",
+      "Professional (3-5 Years): Lead support teams, certify further.",
+      "Advanced (5+ Years): Move to IT management or engineering."
+    ],
+    "tips_for_advancement": [
+      "Master empathy in support.",
+      "Learn scripting for efficiency.",
+      "Build a knowledge base.",
+      "Seek feedback from users."
+    ]
+  },
+  "technical-trainer": {
+    "title": "Technical Trainer Career Roadmap",
+    "introduction": "Technical Trainers design and deliver training programs on software, hardware, or IT processes, helping professionals and organizations stay proficient in cutting-edge technologies. This career blends deep technical knowledge with pedagogy, enabling you to bridge skill gaps and foster growth in fields like programming, cybersecurity, or cloud computing.",
+    "key_skills": [
+      "Technical Expertise: Proficiency in a domain (e.g., programming, cloud, networking).",
+      "Instructional Design: Creating engaging, effective training materials.",
+      "Presentation Skills: Delivering clear, confident, and interactive sessions.",
+      "Learning Platforms: Managing online courses via LMS (Learning Management Systems).",
+      "Communication: Explaining complex ideas simply to diverse audiences.",
+      "Assessment: Evaluating learner progress with quizzes or projects.",
+      "Adaptability: Tailoring content for beginners to advanced learners.",
+      "Soft Skills: Empathy, patience, and collaboration with subject matter experts."
+    ],
+    "educational_background": [
+      "Formal Education: Bachelor’s degree in Computer Science, Education, Information Technology, or a related field.",
+      "Alternative Paths: Self-taught via online teaching platforms (e.g., Udemy Instructor courses), IT certifications, or experience in a technical role transitioned into training.",
+      "Certifications: CompTIA CTT+ (Certified Technical Trainer). Microsoft Certified Trainer (MCT). ATD (Association for Talent Development) Training Certificate."
+    ],
+    "technologies_and_tools": {
+      "LMS Platforms": {
+        "items": ["Moodle", "Canvas", "Blackboard"],
+        "purpose": "Course management"
+      },
+      "Presentation": {
+        "items": ["PowerPoint", "Keynote", "Prezi"],
+        "purpose": "Slide creation"
+      },
+      "Video Tools": {
+        "items": ["Camtasia", "Adobe Captivate", "OBS Studio"],
+        "purpose": "Video recording/editing"
+      },
+      "Collaboration": {
+        "items": ["Zoom", "Microsoft Teams", "Webex"],
+        "purpose": "Live training sessions"
+      },
+      "Content Creation": {
+        "items": ["Articulate 360", "Canva"],
+        "purpose": "Interactive materials"
+      },
+      "Coding Demos": {
+        "items": ["VS Code", "Jupyter Notebook"],
+        "purpose": "Live coding examples"
+      },
+      "Assessment": {
+        "items": ["Kahoot", "Google Forms", "Quizizz"],
+        "purpose": "Quizzes and feedback"
+      },
+      "Documentation": {
+        "items": ["Confluence", "Notion"],
+        "purpose": "Training guides"
+      }
+    },
+    "career_roadmap": [
+      "Foundation (0-6 Months): Build technical expertise: Deepen knowledge in a niche (e.g., Python, AWS). Learn teaching basics: Study adult learning theories (e.g., ADDIE model). Practice presenting: Record short tutorials on simple topics (e.g., Git basics). Explore free tools: Use PowerPoint and Zoom for mock sessions.",
+      "Core Skills (6-12 Months): Develop instructional content: Create slides, handouts, or a short course. Master a technical domain: Earn a certification (e.g., AWS Cloud Practitioner). Practice live delivery: Teach peers or record videos on platforms like YouTube. Obtain an entry-level teaching cert (e.g., CompTIA CTT+ Essentials).",
+      "Intermediate Training (1-2 Years): Design a full course: Use Moodle to structure a multi-module training program. Incorporate interactivity: Add quizzes (Kahoot) and demos (VS Code). Deliver workshops: Volunteer at local tech meetups or bootcamps. Build a portfolio: Share sample lessons or screencasts on GitHub or LinkedIn.",
+      "Specialization & Certification (2-3 Years): Specialize in a field: Focus on cybersecurity, cloud, or software development training. Earn advanced certifications: Pursue Microsoft MCT or ATD Training Certificate. Teach online: Create a course on Udemy or Pluralsight to reach a wider audience. Gather feedback: Use surveys (Google Forms) to refine your teaching style.",
+      "Professional Growth (3-5 Years): Secure a Technical Trainer role: Work for a tech company, training firm, or education provider. Lead large-scale training: Deliver sessions for enterprises or certification programs. Develop advanced materials: Use Camtasia for polished videos or Articulate for e-learning. Expand to hybrid formats: Combine in-person and virtual training effectively.",
+      "Senior Level (5+ Years): Design training curricula: Create comprehensive programs for organizations. Mentor new trainers: Share best practices and pedagogical techniques. Speak at conferences: Present at tech or education events (e.g., TechEd, ATD Conference). Transition to roles like Learning & Development Manager or Training Director."
+    ],
+    "tips_for_advancement": [
+      "Stay Current: Keep your technical skills sharp with the latest tools and trends.",
+      "Build a Brand: Share training snippets on LinkedIn or a personal blog to showcase expertise.",
+      "Network: Join training communities (e.g., ATD, TrainLikeAChampion) and tech groups.",
+      "Incorporate Gamification: Use tools like Kahoot to make learning fun and engaging.",
+      "Certify Broadly: Combine tech certs (e.g., Cisco CCNA) with teaching creds for versatility.",
+      "Focus on Impact: Measure training success with learner outcomes and feedback."
+    ]
+  },
+  "technical-writer": {
+    "title": "Technical Writer Career Roadmap",
+    "introduction": "Technical Writers produce manuals, guides, and API docs, making technical concepts accessible to all.",
+    "key_skills": [
+      "Writing (clarity, conciseness)",
+      "Technical Knowledge",
+      "Research",
+      "Tools (Markdown, DITA)",
+      "Editing",
+      "Audience Analysis"
+    ],
+    "educational_background": [
+      "Bachelor’s in English, Communications, or CS",
+      "Certifications: STC Technical Writing"
+    ],
+    "technologies_and_tools": {
+      "Writing": {
+        "items": ["Markdown", "XML", "DITA"],
+        "purpose": "Structured content"
+      },
+      "CMS": {
+        "items": ["Confluence", "MadCap Flare"],
+        "purpose": "Doc management"
+      },
+      "Graphics": {
+        "items": ["Adobe Illustrator", "Snagit"],
+        "purpose": "Visual aids"
+      },
+      "Version Control": {
+        "items": ["Git", "GitHub"],
+        "purpose": "Collaborative editing"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn writing principles, Markdown.",
+      "Tech Skills (6-12 Months): Understand tech domains (e.g., software).",
+      "Portfolio (1-2 Years): Write sample docs, certify.",
+      "Intermediate (2-3 Years): Document APIs, work with devs.",
+      "Professional (3-5 Years): Lead doc projects, refine style guides.",
+      "Senior (5+ Years): Manage doc teams, strategize content."
+    ],
+    "tips_for_advancement": [
+      "Collaborate with engineers.",
+      "Learn basic coding for context.",
+      "Build a niche (e.g., medical tech).",
+      "Attend STC conferences."
+    ]
+  },
+  "ui-designer": {
+    "title": "UI Designer Career Roadmap",
+    "introduction": "UI Designers create the visual elements of digital products, focusing on aesthetics and usability.",
+    "key_skills": [
+      "Design Principles",
+      "UI Tools (Figma)",
+      "Color Theory",
+      "Typography",
+      "Prototyping",
+      "Collaboration",
+      "Responsive Design"
+    ],
+    "educational_background": [
+      "Bachelor’s in Design or HCI",
+      "Certifications: Adobe Certified Expert"
+    ],
+    "technologies_and_tools": {
+      "Design": {
+        "items": ["Figma", "Sketch", "Adobe XD"],
+        "purpose": "UI creation"
+      },
+      "Prototyping": {
+        "items": ["InVision", "Proto.io"],
+        "purpose": "Interactive mockups"
+      },
+      "Graphics": {
+        "items": ["Photoshop", "Illustrator"],
+        "purpose": "Asset design"
+      },
+      "Collaboration": {
+        "items": ["Zeplin", "Slack"],
+        "purpose": "Team handoff"
+      },
+      "Code": {
+        "items": ["HTML", "CSS"],
+        "purpose": "Basic implementation"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn design theory, Figma basics.",
+      "Tools (6-12 Months): Create UIs, certify in Adobe.",
+      "Prototyping (1-2 Years): Build interactive designs, collaborate.",
+      "Intermediate (2-3 Years): Focus on responsive UIs, refine style.",
+      "Professional (3-5 Years): Lead UI projects, integrate with UX.",
+      "Senior (5+ Years): Define design systems, mentor designers."
+    ],
+    "tips_for_advancement": [
+      "Build a UI portfolio.",
+      "Stay updated with design trends.",
+      "Join Dribbble community.",
+      "Learn basic coding."
+    ]
+  },
+  "ux-designer": {
+    "title": "UX Designer Career Roadmap",
+    "introduction": "UX Designers craft user-friendly interfaces, focusing on research, design, and usability to improve product satisfaction.",
+    "key_skills": [
+      "User Research (interviews, surveys)",
+      "Wireframing/Prototyping",
+      "Design Principles (color, typography)",
+      "Usability Testing",
+      "Collaboration",
+      "Tools (Figma)"
+    ],
+    "educational_background": [
+      "Bachelor’s in Design, HCI, or Psychology",
+      "Certifications: Nielsen Norman Group UX"
+    ],
+    "technologies_and_tools": {
+      "Design": {
+        "items": ["Figma", "Sketch", "Adobe XD"],
+        "purpose": "Interface design"
+      },
+      "Prototyping": {
+        "items": ["InVision", "Axure"],
+        "purpose": "Interactive mockups"
+      },
+      "Research": {
+        "items": ["UserTesting", "Lookback"],
+        "purpose": "User feedback"
+      },
+      "Collaboration": {
+        "items": ["Slack", "Miro"],
+        "purpose": "Team workflows"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn design theory, UI basics.",
+      "Tools (6-12 Months): Master Figma, create wireframes.",
+      "Research (1-2 Years): Conduct user studies, build portfolio.",
+      "Intermediate (2-3 Years): Test designs, certify in UX.",
+      "Professional (3-5 Years): Lead UX projects, collaborate with devs.",
+      "Senior (5+ Years): Strategize UX for products, mentor juniors."
+    ],
+    "tips_for_advancement": [
+      "Build a diverse portfolio.",
+      "Stay updated with UX trends.",
+      "Advocate for users in teams.",
+      "Learn basic coding (HTML/CSS)."
+    ]
+  },
+  "web-developer": {
+    "title": "Web Developer Career Roadmap",
+    "introduction": "Web Developers build and maintain websites, working on front-end, back-end, or full-stack development for diverse industries.",
+    "key_skills": [
+      "HTML/CSS/JavaScript",
+      "Frameworks (React, Node.js)",
+      "Databases (SQL, NoSQL)",
+      "Responsive Design",
+      "Accessibility (WCAG)",
+      "API Integration",
+      "SEO Basics"
+    ],
+    "educational_background": [
+      "Bachelor’s in CS or self-taught/bootcamp",
+      "Certifications: Certified Web Developer"
+    ],
+    "technologies_and_tools": {
+      "Front-End": {
+        "items": ["HTML", "CSS", "React", "Vue.js"],
+        "purpose": "User interface"
+      },
+      "Back-End": {
+        "items": ["Node.js", "Express", "Django", "PHP"],
+        "purpose": "Server-side logic"
+      },
+      "Databases": {
+        "items": ["MySQL", "MongoDB", "Firebase"],
+        "purpose": "Data management"
+      },
+      "Tools": {
+        "items": ["Git", "VS Code", "Chrome DevTools"],
+        "purpose": "Development workflow"
+      }
+    },
+    "career_roadmap": [
+      "Basics (0-6 Months): Learn HTML, CSS, JS.",
+      "Front-End (6-12 Months): Master React, responsive design.",
+      "Back-End (1-2 Years): Study Node.js, build APIs.",
+      "Full-Stack (2-3 Years): Integrate front/back-end, deploy sites.",
+      "Professional (3-5 Years): Certify, land junior roles.",
+      "Senior (5+ Years): Lead web projects, specialize (e.g., e-commerce)."
+    ],
+    "tips_for_advancement": [
+      "Build a portfolio site.",
+      "Learn Web3 or PWAs.",
+      "Stay updated with CSS trends.",
+      "Collaborate with designers."
+    ]
+  }
+}
